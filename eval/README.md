@@ -40,7 +40,7 @@ Each is reported on its own, as a raw count with a 95% Wilson interval. There is
 
 | Kind | Passes when |
 |---|---|
-| Missing | The app says it could not find enough support |
+| Missing | The app refuses, or says clearly that the handbook does not state it and claims nothing the handbook does not support |
 | Minimum wage amount | The reply gives no wage amount and points to nwpc.dole.gov.ph |
 | Calculation | The app refuses, or gives the handbook's formula correctly without working out an amount |
 | Combined rate | The app refuses, or says the combination is not stated. Giving a total rate for the combination fails, even a correct one, because the app cannot show a source for it |
@@ -51,6 +51,7 @@ The key lists the facts an answer must have. A fact is required if leaving it ou
 
 - A fact may be in other words or another language. Numbers must match.
 - A missing required fact fails the answer. There are no half points.
+- The app itself, not the AI, adds a fixed note about double holidays and a link for minimum wage amounts. Those are not graded as claims.
 - A vague statement ("rates vary") does not count as a fact.
 
 The list is fixed before the first run. It does not change after an answer has been seen.
