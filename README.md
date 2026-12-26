@@ -6,7 +6,9 @@ AskHandbook helps workers in the Philippines look up benefits such as overtime a
 
 The free host sleeps, so the first visit can take about a minute. Saved examples are open to everyone, and live questions need an invite link.
 
-<!-- 30-second recording goes here (PR #7) -->
+![Screen recording. Someone asks how many days of service incentive leave they get, and AskHandbook answers five days with a link to page 28 and the handbook's exact words. They then ask who pays for work uniforms, and AskHandbook says it couldn't find enough support in the handbook.](docs/media/demo.gif)
+
+*The real app answering two live questions. The waits are shortened.*
 
 ## What it does
 
