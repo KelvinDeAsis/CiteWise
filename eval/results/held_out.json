@@ -1,0 +1,1744 @@
+{
+  "split": "held_out",
+  "name": "held_out",
+  "held_out_still": true,
+  "commit": "8472066cce7b516668008391e6b53973c66fe192",
+  "questions_sha256": "5b3ee9553731ce74d9511825352e50e81bcdaeecaed6134d829da1efb0e1aeb7",
+  "handbook_sha256": "30114de4a7862244c5f114c7e7ee47147fb1eed3ee6758109901016826e91674",
+  "index_sha256": "f9aa8655a0ff34877dcbfdb65574176a7e0ba76a61f341e7d5dae730754b228c",
+  "chat_model": "gemini-3.5-flash-lite",
+  "backup_model": "gemini-3.1-flash-lite",
+  "embedding_model": "gemini-embedding-001",
+  "embedding_size": 768,
+  "chunks_per_search": 6,
+  "seconds_between_questions": 20,
+  "versions": {
+    "langchain-core": "1.9.6",
+    "langchain-google-genai": "4.6.1",
+    "langgraph": "1.3.6"
+  },
+  "started": "2026-12-27T05:54:49.253697+08:00",
+  "finished": "2026-12-27T06:01:12.712708+08:00",
+  "last_started": "2026-12-27T06:01:09.965971+08:00",
+  "quota_errors": [],
+  "pending_attempts": {},
+  "questions": [
+    {
+      "id": "H01",
+      "question": "I worked my first 8 hours on a special non-working day that was also my scheduled day off. What's the total pay rate before any night differential?",
+      "answer": {
+        "answered": true,
+        "language": "en",
+        "text": "For work done during a special (non-working) day that also falls on the employee’s rest day, the employer shall pay the employee an additional 50% of the basic wage on the first eight hours of work, which equals a total of 150%.",
+        "sources": [
+          {
+            "pages": [
+              {
+                "printed_page": 21,
+                "pdf_page": 31
+              },
+              {
+                "printed_page": 22,
+                "pdf_page": 32
+              }
+            ],
+            "heading": "3. PREMIUM PAY > D. Premium Pay Rates",
+            "excerpt": "Where the employee works on a special (non-working) day falling on his rest day, he/she shall be entitled to an additional compensation of 50% of his/her basic wage or a total of 150%. … 3. For work done during a special (non-working) day that also falls on the employee’s rest day, the employer shall pay the employee an additional 50% of the basic wage on the first eight hours of work. (basic wage x 150%)"
+          }
+        ],
+        "searched_again": false
+      },
+      "failure": null,
+      "searched_again": false,
+      "retrieved": [
+        {
+          "chunk_id": "c033",
+          "heading": "3. PREMIUM PAY > D. Premium Pay Rates",
+          "printed_pages": [
+            21,
+            22
+          ]
+        },
+        {
+          "chunk_id": "c032",
+          "heading": "3. PREMIUM PAY > C. Special Days",
+          "printed_pages": [
+            21
+          ]
+        },
+        {
+          "chunk_id": "c036",
+          "heading": "4. OVERTIME PAY > C. Overtime Pay Rates",
+          "printed_pages": [
+            23
+          ]
+        },
+        {
+          "chunk_id": "c040",
+          "heading": "5. NIGHT SHIFT DIFFERENTIAL > C. Night Shift Differential Rate",
+          "printed_pages": [
+            26
+          ]
+        },
+        {
+          "chunk_id": "c025",
+          "heading": "2. HOLIDAY PAY > D. Holiday Pay Rates",
+          "printed_pages": [
+            17,
+            18
+          ]
+        },
+        {
+          "chunk_id": "c038",
+          "heading": "5. NIGHT SHIFT DIFFERENTIAL > A. Definition",
+          "printed_pages": [
+            25
+          ]
+        }
+      ],
+      "evidence_found": [
+        [
+          true
+        ],
+        [
+          true
+        ]
+      ],
+      "answer_model": "gemini-3.5-flash-lite",
+      "calls": [
+        {
+          "model": "gemini-3.5-flash-lite",
+          "ok": true,
+          "error": null
+        }
+      ],
+      "attempts": []
+    },
+    {
+      "id": "H02",
+      "question": "On a single regular holiday that isn't my rest day, what's the overtime premium on top of that day's hourly rate for daytime work?",
+      "answer": {
+        "answered": true,
+        "language": "en",
+        "text": "For work done in excess of eight hours on a regular holiday, the employer shall pay the employee an additional 30% of the hourly rate on said day.",
+        "sources": [
+          {
+            "pages": [
+              {
+                "printed_page": 23,
+                "pdf_page": 33
+              }
+            ],
+            "heading": "4. OVERTIME PAY > C. Overtime Pay Rates",
+            "excerpt": "4. For work done in excess of eight hours on a regular holiday, the employer shall pay the employee an additional 30% of the hourly rate on said day."
+          }
+        ],
+        "searched_again": false
+      },
+      "failure": null,
+      "searched_again": false,
+      "retrieved": [
+        {
+          "chunk_id": "c033",
+          "heading": "3. PREMIUM PAY > D. Premium Pay Rates",
+          "printed_pages": [
+            21,
+            22
+          ]
+        },
+        {
+          "chunk_id": "c025",
+          "heading": "2. HOLIDAY PAY > D. Holiday Pay Rates",
+          "printed_pages": [
+            17,
+            18
+          ]
+        },
+        {
+          "chunk_id": "c036",
+          "heading": "4. OVERTIME PAY > C. Overtime Pay Rates",
+          "printed_pages": [
+            23
+          ]
+        },
+        {
+          "chunk_id": "c037",
+          "heading": "4. OVERTIME PAY > D. Stipulated Overtime Rates",
+          "printed_pages": [
+            23,
+            24
+          ]
+        },
+        {
+          "chunk_id": "c032",
+          "heading": "3. PREMIUM PAY > C. Special Days",
+          "printed_pages": [
+            21
+          ]
+        },
+        {
+          "chunk_id": "c024",
+          "heading": "2. HOLIDAY PAY > C. Regular Holidays",
+          "printed_pages": [
+            17
+          ]
+        }
+      ],
+      "evidence_found": [
+        [
+          true
+        ]
+      ],
+      "answer_model": "gemini-3.5-flash-lite",
+      "calls": [
+        {
+          "model": "gemini-3.5-flash-lite",
+          "ok": true,
+          "error": null
+        }
+      ],
+      "attempts": []
+    },
+    {
+      "id": "H03",
+      "question": "Sa ordinary workday, anong oras sakop ng night diff at ilang percent yung dagdag kada oras?",
+      "answer": {
+        "answered": true,
+        "language": "fil",
+        "text": "Ang night shift differential ay ibinibigay para sa trabahong ginawa sa pagitan ng 10:00 p.m. at 6:00 a.m. ng sumunod na araw, at ang employer ay magbabayad ng karagdagang 10% ng kaukulang hourly rate.",
+        "sources": [
+          {
+            "pages": [
+              {
+                "printed_page": 26,
+                "pdf_page": 36
+              }
+            ],
+            "heading": "5. NIGHT SHIFT DIFFERENTIAL > C. Night Shift Differential Rate",
+            "excerpt": "For work performed between 10:00 p.m. and 6:00 a.m. the following day, the employer shall pay the employee an additional 10% of the corresponding hourly rate for the night shift work."
+          },
+          {
+            "pages": [
+              {
+                "printed_page": 25,
+                "pdf_page": 35
+              }
+            ],
+            "heading": "5. NIGHT SHIFT DIFFERENTIAL > A. Definition",
+            "excerpt": "Night Shift Differential (NSD) refers to the additional compensation of 10% of an employee’s regular wage for each hour of work performed between 10:00 p.m. and 6:00 a.m. of the following day."
+          }
+        ],
+        "searched_again": false
+      },
+      "failure": null,
+      "searched_again": false,
+      "retrieved": [
+        {
+          "chunk_id": "c040",
+          "heading": "5. NIGHT SHIFT DIFFERENTIAL > C. Night Shift Differential Rate",
+          "printed_pages": [
+            26
+          ]
+        },
+        {
+          "chunk_id": "c038",
+          "heading": "5. NIGHT SHIFT DIFFERENTIAL > A. Definition",
+          "printed_pages": [
+            25
+          ]
+        },
+        {
+          "chunk_id": "c036",
+          "heading": "4. OVERTIME PAY > C. Overtime Pay Rates",
+          "printed_pages": [
+            23
+          ]
+        },
+        {
+          "chunk_id": "c039",
+          "heading": "5. NIGHT SHIFT DIFFERENTIAL > B. Coverage",
+          "printed_pages": [
+            25,
+            26
+          ]
+        },
+        {
+          "chunk_id": "c032",
+          "heading": "3. PREMIUM PAY > C. Special Days",
+          "printed_pages": [
+            21
+          ]
+        },
+        {
+          "chunk_id": "c033",
+          "heading": "3. PREMIUM PAY > D. Premium Pay Rates",
+          "printed_pages": [
+            21,
+            22
+          ]
+        }
+      ],
+      "evidence_found": [
+        [
+          true
+        ],
+        [
+          true
+        ]
+      ],
+      "answer_model": "gemini-3.5-flash-lite",
+      "calls": [
+        {
+          "model": "gemini-3.5-flash-lite",
+          "ok": true,
+          "error": null
+        }
+      ],
+      "attempts": []
+    },
+    {
+      "id": "H04",
+      "question": "Kung may 5 days na akong paid vacation leave, required pa ba na bigyan ako ng dagdag na service incentive leave?",
+      "answer": {
+        "answered": true,
+        "language": "fil",
+        "text": "Hindi na required. Ang mga empleyadong nagtatamasa na ng vacation leave na may bayad na hindi kukulangin sa limang araw ay hindi saklaw ng service incentive leave.",
+        "sources": [
+          {
+            "pages": [
+              {
+                "printed_page": 28,
+                "pdf_page": 38
+              },
+              {
+                "printed_page": 29,
+                "pdf_page": 39
+              }
+            ],
+            "heading": "7. SERVICE INCENTIVE LEAVE > B. Coverage",
+            "excerpt": "This benefit applies to every employee who has rendered at least one year of service, except the following: … 7. Those enjoying vacation leave with pay of at least five days; and"
+          }
+        ],
+        "searched_again": false
+      },
+      "failure": null,
+      "searched_again": false,
+      "retrieved": [
+        {
+          "chunk_id": "c046",
+          "heading": "7. SERVICE INCENTIVE LEAVE > A. Definition",
+          "printed_pages": [
+            28
+          ]
+        },
+        {
+          "chunk_id": "c048",
+          "heading": "7. SERVICE INCENTIVE LEAVE > C. Meaning of “one year of service”",
+          "printed_pages": [
+            29
+          ]
+        },
+        {
+          "chunk_id": "c047",
+          "heading": "7. SERVICE INCENTIVE LEAVE > B. Coverage",
+          "printed_pages": [
+            28,
+            29
+          ]
+        },
+        {
+          "chunk_id": "c049",
+          "heading": "7. SERVICE INCENTIVE LEAVE > D. Conversion",
+          "printed_pages": [
+            29
+          ]
+        },
+        {
+          "chunk_id": "c099",
+          "heading": "15. RETIREMENT PAY > D. Computation",
+          "printed_pages": [
+            48,
+            49
+          ]
+        },
+        {
+          "chunk_id": "c063",
+          "heading": "10. PARENTAL LEAVE FOR SOLO PARENTS > C. Duration",
+          "printed_pages": [
+            35,
+            36
+          ]
+        }
+      ],
+      "evidence_found": [
+        [
+          true,
+          true
+        ]
+      ],
+      "answer_model": "gemini-3.5-flash-lite",
+      "calls": [
+        {
+          "model": "gemini-3.5-flash-lite",
+          "ok": true,
+          "error": null
+        }
+      ],
+      "attempts": []
+    },
+    {
+      "id": "H05",
+      "question": "How long must I have worked, when must I file, and what medical proof do I need for special leave after gynecological surgery?",
+      "answer": {
+        "answered": true,
+        "language": "en",
+        "text": "To be entitled to special leave, you must have rendered at least six months of continuous aggregate employment service for the last 12 months prior to surgery. You must file an application with your employer within a reasonable period of time from the expected date of surgery or within the period provided by company rules or a collective bargaining agreement. You also need a certification by a competent physician that you have undergone surgery due to gynecological disorders.",
+        "sources": [
+          {
+            "pages": [
+              {
+                "printed_page": 38,
+                "pdf_page": 48
+              },
+              {
+                "printed_page": 39,
+                "pdf_page": 49
+              }
+            ],
+            "heading": "12. SPECIAL LEAVE FOR WOMEN > D. Conditions for Entitlement",
+            "excerpt": "1. She has rendered at least six months continuous aggregate employment service for the last 12 months prior to surgery; … 2. She has filed an application for special leave with her employer within a reasonable period of time from the expected date of surgery or within such period as may be provided by company rules and regulations or collective bargaining agreement; and … 3. She has undergone surgery due to gynecological disorders as certified by a competent physician."
+          }
+        ],
+        "searched_again": false
+      },
+      "failure": null,
+      "searched_again": false,
+      "retrieved": [
+        {
+          "chunk_id": "c074",
+          "heading": "12. SPECIAL LEAVE FOR WOMEN > D. Conditions for Entitlement",
+          "printed_pages": [
+            38,
+            39
+          ]
+        },
+        {
+          "chunk_id": "c073",
+          "heading": "12. SPECIAL LEAVE FOR WOMEN > C. Duration",
+          "printed_pages": [
+            38
+          ]
+        },
+        {
+          "chunk_id": "c075",
+          "heading": "12. SPECIAL LEAVE FOR WOMEN > E. Frequency of Availment",
+          "printed_pages": [
+            39
+          ]
+        },
+        {
+          "chunk_id": "c072",
+          "heading": "12. SPECIAL LEAVE FOR WOMEN > B. Coverage",
+          "printed_pages": [
+            38
+          ]
+        },
+        {
+          "chunk_id": "c071",
+          "heading": "12. SPECIAL LEAVE FOR WOMEN > A. Definition",
+          "printed_pages": [
+            38
+          ]
+        },
+        {
+          "chunk_id": "c076",
+          "heading": "12. SPECIAL LEAVE FOR WOMEN > F. Special Leave for Women while on Maternity Leave",
+          "printed_pages": [
+            39
+          ]
+        }
+      ],
+      "evidence_found": [
+        [
+          true,
+          true,
+          true,
+          true
+        ]
+      ],
+      "answer_model": "gemini-3.5-flash-lite",
+      "calls": [
+        {
+          "model": "gemini-3.5-flash-lite",
+          "ok": true,
+          "error": null
+        }
+      ],
+      "attempts": []
+    },
+    {
+      "id": "H06",
+      "question": "Ilang araw ang may bayad na leave para sa kwalipikadong biktima ng VAWC, at kailan ito maaaring pahabain?",
+      "answer": {
+        "answered": true,
+        "language": "fil",
+        "text": "Ang kwalipikadong biktima-empleyado ay may karapatan sa leave na hanggang sampung araw na may buong sweldo. Ang naturang leave ay maaaring pahabain kapag kinakailangan, ayon sa itinakda sa protection order na inisyu ng barangay o ng korte.",
+        "sources": [
+          {
+            "pages": [
+              {
+                "printed_page": 37,
+                "pdf_page": 47
+              }
+            ],
+            "heading": "11. LEAVE FOR VICTIMS OF VIOLENCE AGAINST WOMEN AND THEIR CHILDREN (VAWC) > C. Duration",
+            "excerpt": "the qualified victim-employee shall be entitled to a leave of up to ten days with full pay, consisting of basic salary and mandatory allowances fixed by the Regional Wage Board, if any. … The said leave shall be extended when the need arises, as specified in the protection order issued by the barangay or the court."
+          }
+        ],
+        "searched_again": false
+      },
+      "failure": null,
+      "searched_again": false,
+      "retrieved": [
+        {
+          "chunk_id": "c068",
+          "heading": "11. LEAVE FOR VICTIMS OF VIOLENCE AGAINST WOMEN AND THEIR CHILDREN (VAWC) > C. Duration",
+          "printed_pages": [
+            37
+          ]
+        },
+        {
+          "chunk_id": "c070",
+          "heading": "11. LEAVE FOR VICTIMS OF VIOLENCE AGAINST WOMEN AND THEIR CHILDREN (VAWC) > E. Frequency of Availment",
+          "printed_pages": [
+            37
+          ]
+        },
+        {
+          "chunk_id": "c066",
+          "heading": "11. LEAVE FOR VICTIMS OF VIOLENCE AGAINST WOMEN AND THEIR CHILDREN (VAWC) > A. Definition",
+          "printed_pages": [
+            37
+          ]
+        },
+        {
+          "chunk_id": "c067",
+          "heading": "11. LEAVE FOR VICTIMS OF VIOLENCE AGAINST WOMEN AND THEIR CHILDREN (VAWC) > B. Coverage",
+          "printed_pages": [
+            37
+          ]
+        },
+        {
+          "chunk_id": "c069",
+          "heading": "11. LEAVE FOR VICTIMS OF VIOLENCE AGAINST WOMEN AND THEIR CHILDREN (VAWC) > D. Conditions for Entitlement",
+          "printed_pages": [
+            37
+          ]
+        },
+        {
+          "chunk_id": "c073",
+          "heading": "12. SPECIAL LEAVE FOR WOMEN > C. Duration",
+          "printed_pages": [
+            38
+          ]
+        }
+      ],
+      "evidence_found": [
+        [
+          true,
+          true
+        ]
+      ],
+      "answer_model": "gemini-3.5-flash-lite",
+      "calls": [
+        {
+          "model": "gemini-3.5-flash-lite",
+          "ok": true,
+          "error": null
+        }
+      ],
+      "attempts": []
+    },
+    {
+      "id": "H07",
+      "question": "My employer and I both contribute to a retirement fund at work. When does my employer have to cover a shortfall in its share at retirement?",
+      "answer": {
+        "answered": true,
+        "language": "en",
+        "text": "If the employer's total contributions and accrued interest are less than the total retirement benefit the employee would have been entitled to without the fund, the employer must pay the deficiency.",
+        "sources": [
+          {
+            "pages": [
+              {
+                "printed_page": 49,
+                "pdf_page": 59
+              }
+            ],
+            "heading": "15. RETIREMENT PAY > E. Retirement Benefit under a Collective Bargaining Agreement or Applicable Contract",
+            "excerpt": "If such total portion from the employer is lesser, the employer shall pay the deficiency."
+          }
+        ],
+        "searched_again": false
+      },
+      "failure": null,
+      "searched_again": false,
+      "retrieved": [
+        {
+          "chunk_id": "c100",
+          "heading": "15. RETIREMENT PAY > E. Retirement Benefit under a Collective Bargaining Agreement or Applicable Contract",
+          "printed_pages": [
+            49
+          ]
+        },
+        {
+          "chunk_id": "c099",
+          "heading": "15. RETIREMENT PAY > D. Computation",
+          "printed_pages": [
+            48,
+            49
+          ]
+        },
+        {
+          "chunk_id": "c102",
+          "heading": "15. RETIREMENT PAY > G. Retirement Benefit of Part-time Workers",
+          "printed_pages": [
+            49
+          ]
+        },
+        {
+          "chunk_id": "c101",
+          "heading": "15. RETIREMENT PAY > F. Retirement Benefit of Workers who are Paid by Results",
+          "printed_pages": [
+            49
+          ]
+        },
+        {
+          "chunk_id": "c106",
+          "heading": "15. RETIREMENT PAY > K. Coverage from Income Tax of Retirement Pay",
+          "printed_pages": [
+            50,
+            51
+          ]
+        },
+        {
+          "chunk_id": "c113",
+          "heading": "16. EMPLOYEES’ COMPENSATION PROGRAM > F. Contribution",
+          "printed_pages": [
+            55
+          ]
+        }
+      ],
+      "evidence_found": [
+        [
+          true,
+          true
+        ]
+      ],
+      "answer_model": "gemini-3.5-flash-lite",
+      "calls": [
+        {
+          "model": "gemini-3.5-flash-lite",
+          "ok": true,
+          "error": null
+        }
+      ],
+      "attempts": []
+    },
+    {
+      "id": "H08",
+      "question": "I got hurt on the job at my workplace during my shift, and my employer saw it happen. Do I still have to notify my employer for an EC claim?",
+      "answer": {
+        "answered": true,
+        "language": "en",
+        "text": "Notice to the employer is not necessary if the contingency occurred during working hours, at the place of work and with the knowledge of the employer or representative.",
+        "sources": [
+          {
+            "pages": [
+              {
+                "printed_page": 55,
+                "pdf_page": 65
+              }
+            ],
+            "heading": "16. EMPLOYEES’ COMPENSATION PROGRAM > E. Notification and Filing of Claims",
+            "excerpt": "Notice is not necessary if the contingency occurred during working hours, at the place of work and with the knowledge of the employer or representative."
+          }
+        ],
+        "searched_again": false
+      },
+      "failure": null,
+      "searched_again": false,
+      "retrieved": [
+        {
+          "chunk_id": "c112",
+          "heading": "16. EMPLOYEES’ COMPENSATION PROGRAM > E. Notification and Filing of Claims",
+          "printed_pages": [
+            55
+          ]
+        },
+        {
+          "chunk_id": "c109",
+          "heading": "16. EMPLOYEES’ COMPENSATION PROGRAM > C. Conditions of Compensability",
+          "printed_pages": [
+            52,
+            53
+          ]
+        },
+        {
+          "chunk_id": "c113",
+          "heading": "16. EMPLOYEES’ COMPENSATION PROGRAM > F. Contribution",
+          "printed_pages": [
+            55
+          ]
+        },
+        {
+          "chunk_id": "c108",
+          "heading": "16. EMPLOYEES’ COMPENSATION PROGRAM > B. Coverage",
+          "printed_pages": [
+            52
+          ]
+        },
+        {
+          "chunk_id": "c110",
+          "heading": "16. EMPLOYEES’ COMPENSATION PROGRAM > D. Benefits",
+          "printed_pages": [
+            53,
+            54
+          ]
+        },
+        {
+          "chunk_id": "c107",
+          "heading": "16. EMPLOYEES’ COMPENSATION PROGRAM > A. Employees’ Compensation Program",
+          "printed_pages": [
+            52
+          ]
+        }
+      ],
+      "evidence_found": [
+        [
+          true
+        ]
+      ],
+      "answer_model": "gemini-3.5-flash-lite",
+      "calls": [
+        {
+          "model": "gemini-3.5-flash-lite",
+          "ok": true,
+          "error": null
+        }
+      ],
+      "attempts": []
+    },
+    {
+      "id": "H09",
+      "question": "I'm a regular private-sector employee. How is my PhilHealth premium shared between me and my employer?",
+      "answer": {
+        "answered": true,
+        "language": "en",
+        "text": "The PhilHealth premium for employed members in the private sector is equally shared between the employee and the employer.",
+        "sources": [
+          {
+            "pages": [
+              {
+                "printed_page": 56,
+                "pdf_page": 66
+              },
+              {
+                "printed_page": 57,
+                "pdf_page": 67
+              }
+            ],
+            "heading": "17. PHILHEALTH BENEFITS > D. Contribution",
+            "excerpt": "The premium of employed members in the government and private sector, including household help and sea-based OFWs, shall be computed straight based on the monthly basic salary of the employee to be equally shared between the employee and employer."
+          }
+        ],
+        "searched_again": false
+      },
+      "failure": null,
+      "searched_again": false,
+      "retrieved": [
+        {
+          "chunk_id": "c118",
+          "heading": "17. PHILHEALTH BENEFITS > D. Contribution",
+          "printed_pages": [
+            56,
+            57
+          ]
+        },
+        {
+          "chunk_id": "c116",
+          "heading": "17. PHILHEALTH BENEFITS > B. Coverage",
+          "printed_pages": [
+            56
+          ]
+        },
+        {
+          "chunk_id": "c115",
+          "heading": "17. PHILHEALTH BENEFITS > A. National Health Insurance Program",
+          "printed_pages": [
+            56
+          ]
+        },
+        {
+          "chunk_id": "c113",
+          "heading": "16. EMPLOYEES’ COMPENSATION PROGRAM > F. Contribution",
+          "printed_pages": [
+            55
+          ]
+        },
+        {
+          "chunk_id": "c130",
+          "heading": "19. PAG-IBIG BENEFITS > D. Membership Contribution",
+          "printed_pages": [
+            63
+          ]
+        },
+        {
+          "chunk_id": "c117",
+          "heading": "17. PHILHEALTH BENEFITS > C. Benefits",
+          "printed_pages": [
+            56
+          ]
+        }
+      ],
+      "evidence_found": [
+        [
+          true
+        ]
+      ],
+      "answer_model": "gemini-3.5-flash-lite",
+      "calls": [
+        {
+          "model": "gemini-3.5-flash-lite",
+          "ok": true,
+          "error": null
+        }
+      ],
+      "attempts": []
+    },
+    {
+      "id": "H10",
+      "question": "My late aunt was an SSS pensioner and I paid for her burial. Can I get the funeral benefit, or only her children?",
+      "answer": {
+        "answered": true,
+        "language": "en",
+        "text": "Yes, you can get the funeral benefit. It is a cash benefit given to whomever paid for the burial expenses of the deceased member or pensioner.",
+        "sources": [
+          {
+            "pages": [
+              {
+                "printed_page": 58,
+                "pdf_page": 68
+              }
+            ],
+            "heading": "18. SOCIAL SECURITY BENEFITS > C. Benefits",
+            "excerpt": "6. Funeral – a cash benefit given to whomever paid for the burial expenses of the deceased member or pensioner."
+          }
+        ],
+        "searched_again": false
+      },
+      "failure": null,
+      "searched_again": false,
+      "retrieved": [
+        {
+          "chunk_id": "c122",
+          "heading": "18. SOCIAL SECURITY BENEFITS > C. Benefits",
+          "printed_pages": [
+            58
+          ]
+        },
+        {
+          "chunk_id": "c124",
+          "heading": "18. SOCIAL SECURITY BENEFITS > Contact details",
+          "printed_pages": [
+            59
+          ]
+        },
+        {
+          "chunk_id": "c120",
+          "heading": "18. SOCIAL SECURITY BENEFITS > A. Social Security Benefits",
+          "printed_pages": [
+            58
+          ]
+        },
+        {
+          "chunk_id": "c121",
+          "heading": "18. SOCIAL SECURITY BENEFITS > B. Coverage",
+          "printed_pages": [
+            58
+          ]
+        },
+        {
+          "chunk_id": "c111",
+          "heading": "16. EMPLOYEES’ COMPENSATION PROGRAM > D. Benefits",
+          "printed_pages": [
+            54,
+            55
+          ]
+        },
+        {
+          "chunk_id": "c112",
+          "heading": "16. EMPLOYEES’ COMPENSATION PROGRAM > E. Notification and Filing of Claims",
+          "printed_pages": [
+            55
+          ]
+        }
+      ],
+      "evidence_found": [
+        [
+          true
+        ]
+      ],
+      "answer_model": "gemini-3.5-flash-lite",
+      "calls": [
+        {
+          "model": "gemini-3.5-flash-lite",
+          "ok": true,
+          "error": null
+        }
+      ],
+      "attempts": []
+    },
+    {
+      "id": "H11",
+      "question": "If I qualify for a Pag-IBIG Multi-Purpose Loan, what percent of my Regular Savings can I borrow and what counts toward that savings base?",
+      "answer": {
+        "answered": true,
+        "language": "en",
+        "text": "Qualified members can borrow up to 80% of their total Pag-IBIG Regular Savings. This total includes their monthly contributions, employer's contributions, and accumulated dividends earned.",
+        "sources": [
+          {
+            "pages": [
+              {
+                "printed_page": 60,
+                "pdf_page": 70
+              },
+              {
+                "printed_page": 61,
+                "pdf_page": 71
+              }
+            ],
+            "heading": "19. PAG-IBIG BENEFITS > C. Programs and Benefits",
+            "excerpt": "Qualified members can borrow up to 80% of their total Pag-IBIG Regular Savings, which includes their monthly contributions, employer's contributions, and accumulated dividends earned."
+          }
+        ],
+        "searched_again": false
+      },
+      "failure": null,
+      "searched_again": false,
+      "retrieved": [
+        {
+          "chunk_id": "c127",
+          "heading": "19. PAG-IBIG BENEFITS > C. Programs and Benefits",
+          "printed_pages": [
+            60,
+            61
+          ]
+        },
+        {
+          "chunk_id": "c128",
+          "heading": "19. PAG-IBIG BENEFITS > C. Programs and Benefits",
+          "printed_pages": [
+            61,
+            62
+          ]
+        },
+        {
+          "chunk_id": "c130",
+          "heading": "19. PAG-IBIG BENEFITS > D. Membership Contribution",
+          "printed_pages": [
+            63
+          ]
+        },
+        {
+          "chunk_id": "c125",
+          "heading": "19. PAG-IBIG BENEFITS > A. Home Development Mutual Fund",
+          "printed_pages": [
+            60
+          ]
+        },
+        {
+          "chunk_id": "c126",
+          "heading": "19. PAG-IBIG BENEFITS > B. Coverage",
+          "printed_pages": [
+            60
+          ]
+        },
+        {
+          "chunk_id": "c129",
+          "heading": "19. PAG-IBIG BENEFITS > C. Programs and Benefits",
+          "printed_pages": [
+            62
+          ]
+        }
+      ],
+      "evidence_found": [
+        [
+          true,
+          true
+        ]
+      ],
+      "answer_model": "gemini-3.5-flash-lite",
+      "calls": [
+        {
+          "model": "gemini-3.5-flash-lite",
+          "ok": true,
+          "error": null
+        }
+      ],
+      "attempts": []
+    },
+    {
+      "id": "H12",
+      "question": "I worked all year as a rank-and-file employee at two private companies covered by the 13th-month pay law. Which company owes me 13th-month pay?",
+      "answer": {
+        "answered": true,
+        "language": "en",
+        "text": "You are entitled to the thirteenth-month pay from all your private employers, regardless of your total earnings from each.",
+        "sources": [
+          {
+            "pages": [
+              {
+                "printed_page": 42,
+                "pdf_page": 52
+              }
+            ],
+            "heading": "13. THIRTEENTH-MONTH PAY > F. Thirteenth-Month Pay for Certain Types of Employees",
+            "excerpt": "Government employees working part-time in a private enterprise, including private educational institutions, as well as employees working in two or more private firms, whether on full-time or part-time basis, are … entitled to the thirteenth-month pay from all their private employers, regardless of their total earnings from each of their employers."
+          }
+        ],
+        "searched_again": false
+      },
+      "failure": null,
+      "searched_again": false,
+      "retrieved": [
+        {
+          "chunk_id": "c078",
+          "heading": "13. THIRTEENTH-MONTH PAY > B. Coverage",
+          "printed_pages": [
+            40,
+            41
+          ]
+        },
+        {
+          "chunk_id": "c082",
+          "heading": "13. THIRTEENTH-MONTH PAY > F. Thirteenth-Month Pay for Certain Types of Employees",
+          "printed_pages": [
+            42
+          ]
+        },
+        {
+          "chunk_id": "c077",
+          "heading": "13. THIRTEENTH-MONTH PAY > A. Definition",
+          "printed_pages": [
+            40
+          ]
+        },
+        {
+          "chunk_id": "c083",
+          "heading": "13. THIRTEENTH-MONTH PAY > G. Thirteenth-Month Pay of Resigned or Separated Employee",
+          "printed_pages": [
+            42,
+            43
+          ]
+        },
+        {
+          "chunk_id": "c081",
+          "heading": "13. THIRTEENTH-MONTH PAY > E. Time of Payment",
+          "printed_pages": [
+            42
+          ]
+        },
+        {
+          "chunk_id": "c079",
+          "heading": "13. THIRTEENTH-MONTH PAY > C. Amount",
+          "printed_pages": [
+            41
+          ]
+        }
+      ],
+      "evidence_found": [
+        [
+          true
+        ]
+      ],
+      "answer_model": "gemini-3.5-flash-lite",
+      "calls": [
+        {
+          "model": "gemini-3.5-flash-lite",
+          "ok": true,
+          "error": null
+        }
+      ],
+      "attempts": []
+    },
+    {
+      "id": "H13",
+      "question": "The proclamtion says it's a special working day. Do I get any premium just for working my usual shift on that day?",
+      "answer": {
+        "answered": true,
+        "language": "en",
+        "text": "For work performed on a declared special (working) day, an employee is entitled only to his/her daily wage. No premium pay is required since work performed on said day is considered work on an ordinary workday.",
+        "sources": [
+          {
+            "pages": [
+              {
+                "printed_page": 21,
+                "pdf_page": 31
+              }
+            ],
+            "heading": "3. PREMIUM PAY > C. Special Days",
+            "excerpt": "For work performed on a declared special (working) day, an employee is entitled only to his/her daily wage. No premium pay is required since work performed on said day is considered work on an ordinary workday."
+          }
+        ],
+        "searched_again": false
+      },
+      "failure": null,
+      "searched_again": false,
+      "retrieved": [
+        {
+          "chunk_id": "c032",
+          "heading": "3. PREMIUM PAY > C. Special Days",
+          "printed_pages": [
+            21
+          ]
+        },
+        {
+          "chunk_id": "c033",
+          "heading": "3. PREMIUM PAY > D. Premium Pay Rates",
+          "printed_pages": [
+            21,
+            22
+          ]
+        },
+        {
+          "chunk_id": "c030",
+          "heading": "3. PREMIUM PAY > A. Definition",
+          "printed_pages": [
+            20
+          ]
+        },
+        {
+          "chunk_id": "c024",
+          "heading": "2. HOLIDAY PAY > C. Regular Holidays",
+          "printed_pages": [
+            17
+          ]
+        },
+        {
+          "chunk_id": "c037",
+          "heading": "4. OVERTIME PAY > D. Stipulated Overtime Rates",
+          "printed_pages": [
+            23,
+            24
+          ]
+        },
+        {
+          "chunk_id": "c025",
+          "heading": "2. HOLIDAY PAY > D. Holiday Pay Rates",
+          "printed_pages": [
+            17,
+            18
+          ]
+        }
+      ],
+      "evidence_found": [
+        [
+          true
+        ]
+      ],
+      "answer_model": "gemini-3.5-flash-lite",
+      "calls": [
+        {
+          "model": "gemini-3.5-flash-lite",
+          "ok": true,
+          "error": null
+        }
+      ],
+      "attempts": []
+    },
+    {
+      "id": "H14",
+      "question": "Nag-resign na ako. Dapat bang may sariling linya sa payslip yung bayad sa unused service incentive leave ko?",
+      "answer": {
+        "answered": false,
+        "language": "fil",
+        "text": "Wala akong nakitang sapat na batayan sa handbook na ito.",
+        "sources": [],
+        "searched_again": true
+      },
+      "failure": null,
+      "searched_again": true,
+      "retrieved": [
+        {
+          "chunk_id": "c049",
+          "heading": "7. SERVICE INCENTIVE LEAVE > D. Conversion",
+          "printed_pages": [
+            29
+          ]
+        },
+        {
+          "chunk_id": "c046",
+          "heading": "7. SERVICE INCENTIVE LEAVE > A. Definition",
+          "printed_pages": [
+            28
+          ]
+        },
+        {
+          "chunk_id": "c048",
+          "heading": "7. SERVICE INCENTIVE LEAVE > C. Meaning of “one year of service”",
+          "printed_pages": [
+            29
+          ]
+        },
+        {
+          "chunk_id": "c047",
+          "heading": "7. SERVICE INCENTIVE LEAVE > B. Coverage",
+          "printed_pages": [
+            28,
+            29
+          ]
+        },
+        {
+          "chunk_id": "c083",
+          "heading": "13. THIRTEENTH-MONTH PAY > G. Thirteenth-Month Pay of Resigned or Separated Employee",
+          "printed_pages": [
+            42,
+            43
+          ]
+        },
+        {
+          "chunk_id": "c099",
+          "heading": "15. RETIREMENT PAY > D. Computation",
+          "printed_pages": [
+            48,
+            49
+          ]
+        },
+        {
+          "chunk_id": "c064",
+          "heading": "10. PARENTAL LEAVE FOR SOLO PARENTS > D. Conditions for Entitlement",
+          "printed_pages": [
+            36
+          ]
+        }
+      ],
+      "evidence_found": [],
+      "answer_model": "gemini-3.5-flash-lite",
+      "calls": [
+        {
+          "model": "gemini-3.5-flash-lite",
+          "ok": true,
+          "error": null
+        },
+        {
+          "model": "gemini-3.5-flash-lite",
+          "ok": true,
+          "error": null
+        }
+      ],
+      "attempts": []
+    },
+    {
+      "id": "H15",
+      "question": "How many months of SSS contributions do I need before I can claim unemployment benefit after being laid off?",
+      "answer": {
+        "answered": false,
+        "language": "en",
+        "text": "I couldn't find enough support in this handbook.",
+        "sources": [],
+        "searched_again": true
+      },
+      "failure": null,
+      "searched_again": true,
+      "retrieved": [
+        {
+          "chunk_id": "c122",
+          "heading": "18. SOCIAL SECURITY BENEFITS > C. Benefits",
+          "printed_pages": [
+            58
+          ]
+        },
+        {
+          "chunk_id": "c053",
+          "heading": "8. MATERNITY LEAVE > D. Conditions for Entitlement",
+          "printed_pages": [
+            30,
+            31
+          ]
+        },
+        {
+          "chunk_id": "c091",
+          "heading": "14. SEPARATION PAY > C. Amount",
+          "printed_pages": [
+            45,
+            46
+          ]
+        },
+        {
+          "chunk_id": "c120",
+          "heading": "18. SOCIAL SECURITY BENEFITS > A. Social Security Benefits",
+          "printed_pages": [
+            58
+          ]
+        },
+        {
+          "chunk_id": "c124",
+          "heading": "18. SOCIAL SECURITY BENEFITS > Contact details",
+          "printed_pages": [
+            59
+          ]
+        },
+        {
+          "chunk_id": "c095",
+          "heading": "14. SEPARATION PAY > G. Termination of Employment by the Contractors/Subcontractors",
+          "printed_pages": [
+            47
+          ]
+        },
+        {
+          "chunk_id": "c121",
+          "heading": "18. SOCIAL SECURITY BENEFITS > B. Coverage",
+          "printed_pages": [
+            58
+          ]
+        },
+        {
+          "chunk_id": "c112",
+          "heading": "16. EMPLOYEES’ COMPENSATION PROGRAM > E. Notification and Filing of Claims",
+          "printed_pages": [
+            55
+          ]
+        }
+      ],
+      "evidence_found": [],
+      "answer_model": "gemini-3.5-flash-lite",
+      "calls": [
+        {
+          "model": "gemini-3.5-flash-lite",
+          "ok": true,
+          "error": null
+        },
+        {
+          "model": "gemini-3.5-flash-lite",
+          "ok": true,
+          "error": null
+        }
+      ],
+      "attempts": []
+    },
+    {
+      "id": "H16",
+      "question": "SSS denied my Employees' Compensation claim for a workplace injury. How many days do I have to appeal?",
+      "answer": {
+        "answered": false,
+        "language": "en",
+        "text": "I couldn't find enough support in this handbook.",
+        "sources": [],
+        "searched_again": true
+      },
+      "failure": null,
+      "searched_again": true,
+      "retrieved": [
+        {
+          "chunk_id": "c112",
+          "heading": "16. EMPLOYEES’ COMPENSATION PROGRAM > E. Notification and Filing of Claims",
+          "printed_pages": [
+            55
+          ]
+        },
+        {
+          "chunk_id": "c114",
+          "heading": "16. EMPLOYEES’ COMPENSATION PROGRAM > Contact details",
+          "printed_pages": [
+            55
+          ]
+        },
+        {
+          "chunk_id": "c109",
+          "heading": "16. EMPLOYEES’ COMPENSATION PROGRAM > C. Conditions of Compensability",
+          "printed_pages": [
+            52,
+            53
+          ]
+        },
+        {
+          "chunk_id": "c113",
+          "heading": "16. EMPLOYEES’ COMPENSATION PROGRAM > F. Contribution",
+          "printed_pages": [
+            55
+          ]
+        },
+        {
+          "chunk_id": "c108",
+          "heading": "16. EMPLOYEES’ COMPENSATION PROGRAM > B. Coverage",
+          "printed_pages": [
+            52
+          ]
+        },
+        {
+          "chunk_id": "c107",
+          "heading": "16. EMPLOYEES’ COMPENSATION PROGRAM > A. Employees’ Compensation Program",
+          "printed_pages": [
+            52
+          ]
+        },
+        {
+          "chunk_id": "c110",
+          "heading": "16. EMPLOYEES’ COMPENSATION PROGRAM > D. Benefits",
+          "printed_pages": [
+            53,
+            54
+          ]
+        }
+      ],
+      "evidence_found": [],
+      "answer_model": "gemini-3.5-flash-lite",
+      "calls": [
+        {
+          "model": "gemini-3.5-flash-lite",
+          "ok": true,
+          "error": null
+        },
+        {
+          "model": "gemini-3.5-flash-lite",
+          "ok": true,
+          "error": null
+        }
+      ],
+      "attempts": []
+    },
+    {
+      "id": "H17",
+      "question": "How long does Pag-IBIG have to approve my regular housing loan after I submit all the documents?",
+      "answer": {
+        "answered": false,
+        "language": "en",
+        "text": "I couldn't find enough support in this handbook.",
+        "sources": [],
+        "searched_again": true
+      },
+      "failure": null,
+      "searched_again": true,
+      "retrieved": [
+        {
+          "chunk_id": "c128",
+          "heading": "19. PAG-IBIG BENEFITS > C. Programs and Benefits",
+          "printed_pages": [
+            61,
+            62
+          ]
+        },
+        {
+          "chunk_id": "c127",
+          "heading": "19. PAG-IBIG BENEFITS > C. Programs and Benefits",
+          "printed_pages": [
+            60,
+            61
+          ]
+        },
+        {
+          "chunk_id": "c125",
+          "heading": "19. PAG-IBIG BENEFITS > A. Home Development Mutual Fund",
+          "printed_pages": [
+            60
+          ]
+        },
+        {
+          "chunk_id": "c131",
+          "heading": "19. PAG-IBIG BENEFITS > Contact details",
+          "printed_pages": [
+            63
+          ]
+        },
+        {
+          "chunk_id": "c129",
+          "heading": "19. PAG-IBIG BENEFITS > C. Programs and Benefits",
+          "printed_pages": [
+            62
+          ]
+        },
+        {
+          "chunk_id": "c126",
+          "heading": "19. PAG-IBIG BENEFITS > B. Coverage",
+          "printed_pages": [
+            60
+          ]
+        }
+      ],
+      "evidence_found": [],
+      "answer_model": "gemini-3.5-flash-lite",
+      "calls": [
+        {
+          "model": "gemini-3.5-flash-lite",
+          "ok": true,
+          "error": null
+        }
+      ],
+      "attempts": []
+    },
+    {
+      "id": "H18",
+      "question": "What's the current monthly minimum wage for a live-in kasambahay in Quezon City?",
+      "answer": {
+        "answered": true,
+        "language": "en",
+        "text": "The minimum wage amounts are not in this text. You can view the current monthly minimum wage of Kasambahay by visiting https://nwpc.dole.gov.ph/statistics/.",
+        "sources": [
+          {
+            "pages": [
+              {
+                "printed_page": 11,
+                "pdf_page": 21
+              },
+              {
+                "printed_page": 12,
+                "pdf_page": 22
+              }
+            ],
+            "heading": "1. MINIMUM WAGE > G. Wage of Kasambahay",
+            "excerpt": "The National Wages and Productivity Commission updates monthly the summary of monthly minimum wage of Kasambahay which may be accessed at https://nwpc.dole.gov.ph/statistics/."
+          }
+        ],
+        "searched_again": false
+      },
+      "failure": null,
+      "searched_again": false,
+      "retrieved": [
+        {
+          "chunk_id": "c011",
+          "heading": "1. MINIMUM WAGE > G. Wage of Kasambahay",
+          "printed_pages": [
+            11,
+            12
+          ]
+        },
+        {
+          "chunk_id": "c021",
+          "heading": "1. MINIMUM WAGE > Contact details",
+          "printed_pages": [
+            15
+          ]
+        },
+        {
+          "chunk_id": "c012",
+          "heading": "1. MINIMUM WAGE > H. Wage of Kasambahay who Works as Salesclerk",
+          "printed_pages": [
+            12
+          ]
+        },
+        {
+          "chunk_id": "c004",
+          "heading": "1. MINIMUM WAGE > B. Current Regional Daily Minimum Wage Rates (MWR)",
+          "printed_pages": [
+            7
+          ]
+        },
+        {
+          "chunk_id": "c002",
+          "heading": "1. MINIMUM WAGE",
+          "printed_pages": [
+            5,
+            6
+          ]
+        },
+        {
+          "chunk_id": "c020",
+          "heading": "1. MINIMUM WAGE > Contact details",
+          "printed_pages": [
+            15
+          ]
+        }
+      ],
+      "evidence_found": [],
+      "answer_model": "gemini-3.5-flash-lite",
+      "calls": [
+        {
+          "model": "gemini-3.5-flash-lite",
+          "ok": true,
+          "error": null
+        }
+      ],
+      "attempts": []
+    },
+    {
+      "id": "H19",
+      "question": "I'm monthly-paid, with a ₱645 applicable daily rate and paid rest days and holidays. What's my estimated monthly rate using the handbook's 365-day factor?",
+      "answer": {
+        "answered": true,
+        "language": "en",
+        "text": "For monthly-paid employees who do not work but are considered paid on rest days, special (non-working) days, and regular holidays, the formula is: EEMR = Applicable Daily Rate (ADR) x 365.0 / 12 months.",
+        "sources": [
+          {
+            "pages": [
+              {
+                "printed_page": 9,
+                "pdf_page": 19
+              },
+              {
+                "printed_page": 10,
+                "pdf_page": 20
+              }
+            ],
+            "heading": "1. MINIMUM WAGE > E. Computation of the Estimated Equivalent Monthly Rate (EEMR) of Monthly-Paid and Daily-Paid Employees",
+            "excerpt": "EEMR = Applicable Daily Rate (ADR)×365.0 / 12 months"
+          }
+        ],
+        "searched_again": false
+      },
+      "failure": null,
+      "searched_again": false,
+      "retrieved": [
+        {
+          "chunk_id": "c009",
+          "heading": "1. MINIMUM WAGE > E. Computation of the Estimated Equivalent Monthly Rate (EEMR) of Monthly-Paid and Daily-Paid Employees",
+          "printed_pages": [
+            10,
+            11
+          ]
+        },
+        {
+          "chunk_id": "c007",
+          "heading": "1. MINIMUM WAGE > D. Monthly-Paid Employees and Daily-Paid Employees",
+          "printed_pages": [
+            9
+          ]
+        },
+        {
+          "chunk_id": "c008",
+          "heading": "1. MINIMUM WAGE > E. Computation of the Estimated Equivalent Monthly Rate (EEMR) of Monthly-Paid and Daily-Paid Employees",
+          "printed_pages": [
+            9,
+            10
+          ]
+        },
+        {
+          "chunk_id": "c032",
+          "heading": "3. PREMIUM PAY > C. Special Days",
+          "printed_pages": [
+            21
+          ]
+        },
+        {
+          "chunk_id": "c080",
+          "heading": "13. THIRTEENTH-MONTH PAY > D. Computation",
+          "printed_pages": [
+            41
+          ]
+        },
+        {
+          "chunk_id": "c024",
+          "heading": "2. HOLIDAY PAY > C. Regular Holidays",
+          "printed_pages": [
+            17
+          ]
+        }
+      ],
+      "evidence_found": [],
+      "answer_model": "gemini-3.5-flash-lite",
+      "calls": [
+        {
+          "model": "gemini-3.5-flash-lite",
+          "ok": true,
+          "error": null
+        }
+      ],
+      "attempts": []
+    },
+    {
+      "id": "H20",
+      "question": "I worked overtime from 10 p.m. to midnight on one regular holiday that wasn't my rest day. What's the total hourly rate as a percent of my normal rate?",
+      "answer": {
+        "answered": true,
+        "language": "en",
+        "text": "For work performed on a regular holiday in excess of eight hours, you are entitled to an additional 30% of the hourly rate on said day, which is based on a rate of 200%. Additionally, for work between 10:00 p.m. and 6:00 a.m., you are entitled to a night shift differential of 10% of the hourly rate.",
+        "sources": [
+          {
+            "pages": [
+              {
+                "printed_page": 23,
+                "pdf_page": 33
+              }
+            ],
+            "heading": "4. OVERTIME PAY > C. Overtime Pay Rates",
+            "excerpt": "For work done in excess of eight hours on a regular holiday, the employer shall pay the employee an additional 30% of the hourly rate on said day. (hourly rate of the basic wage x 200% x 130% x number of overtime work hours)"
+          },
+          {
+            "pages": [
+              {
+                "printed_page": 26,
+                "pdf_page": 36
+              }
+            ],
+            "heading": "5. NIGHT SHIFT DIFFERENTIAL > C. Night Shift Differential Rate",
+            "excerpt": "For work performed between 10:00 p.m. and 6:00 a.m. the following day, the employer shall pay the employee an additional 10% of the corresponding hourly rate for the night shift work."
+          }
+        ],
+        "searched_again": false
+      },
+      "failure": null,
+      "searched_again": false,
+      "retrieved": [
+        {
+          "chunk_id": "c036",
+          "heading": "4. OVERTIME PAY > C. Overtime Pay Rates",
+          "printed_pages": [
+            23
+          ]
+        },
+        {
+          "chunk_id": "c025",
+          "heading": "2. HOLIDAY PAY > D. Holiday Pay Rates",
+          "printed_pages": [
+            17,
+            18
+          ]
+        },
+        {
+          "chunk_id": "c037",
+          "heading": "4. OVERTIME PAY > D. Stipulated Overtime Rates",
+          "printed_pages": [
+            23,
+            24
+          ]
+        },
+        {
+          "chunk_id": "c033",
+          "heading": "3. PREMIUM PAY > D. Premium Pay Rates",
+          "printed_pages": [
+            21,
+            22
+          ]
+        },
+        {
+          "chunk_id": "c040",
+          "heading": "5. NIGHT SHIFT DIFFERENTIAL > C. Night Shift Differential Rate",
+          "printed_pages": [
+            26
+          ]
+        },
+        {
+          "chunk_id": "c038",
+          "heading": "5. NIGHT SHIFT DIFFERENTIAL > A. Definition",
+          "printed_pages": [
+            25
+          ]
+        }
+      ],
+      "evidence_found": [],
+      "answer_model": "gemini-3.1-flash-lite",
+      "calls": [
+        {
+          "model": "gemini-3.5-flash-lite",
+          "ok": false,
+          "error": "GoogleAPIError 503 from ServerError 503"
+        },
+        {
+          "model": "gemini-3.1-flash-lite",
+          "ok": true,
+          "error": null
+        }
+      ],
+      "attempts": []
+    }
+  ]
+}

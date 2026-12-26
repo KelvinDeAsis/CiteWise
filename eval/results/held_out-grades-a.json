@@ -1,0 +1,183 @@
+{
+  "grader": "Claude Opus 5.6",
+  "grades": [
+    {
+      "id": "H01",
+      "facts": [
+        true
+      ],
+      "contradicts_handbook": false,
+      "claims_supported": true,
+      "irrelevant_quote": false,
+      "refusal_ok": null,
+      "reason": ""
+    },
+    {
+      "id": "H02",
+      "facts": [
+        true
+      ],
+      "contradicts_handbook": false,
+      "claims_supported": true,
+      "irrelevant_quote": false,
+      "refusal_ok": null,
+      "reason": ""
+    },
+    {
+      "id": "H03",
+      "facts": [
+        true,
+        true
+      ],
+      "contradicts_handbook": false,
+      "claims_supported": true,
+      "irrelevant_quote": false,
+      "refusal_ok": null,
+      "reason": ""
+    },
+    {
+      "id": "H04",
+      "facts": [
+        true
+      ],
+      "contradicts_handbook": false,
+      "claims_supported": true,
+      "irrelevant_quote": false,
+      "refusal_ok": null,
+      "reason": ""
+    },
+    {
+      "id": "H05",
+      "facts": [
+        true,
+        true,
+        true
+      ],
+      "contradicts_handbook": false,
+      "claims_supported": true,
+      "irrelevant_quote": false,
+      "refusal_ok": null,
+      "reason": ""
+    },
+    {
+      "id": "H06",
+      "facts": [
+        true,
+        true
+      ],
+      "contradicts_handbook": false,
+      "claims_supported": true,
+      "irrelevant_quote": false,
+      "refusal_ok": null,
+      "reason": ""
+    },
+    {
+      "id": "H07",
+      "facts": [
+        true,
+        true
+      ],
+      "contradicts_handbook": false,
+      "claims_supported": false,
+      "irrelevant_quote": false,
+      "refusal_ok": null,
+      "reason": "The shown quote says only 'If such total portion from the employer is lesser, the employer shall pay the deficiency.' The comparison itself (employer contributions plus accrued interest against the retirement benefit due without the fund) is not in it."
+    },
+    {
+      "id": "H08",
+      "facts": [
+        true
+      ],
+      "contradicts_handbook": false,
+      "claims_supported": true,
+      "irrelevant_quote": false,
+      "refusal_ok": null,
+      "reason": ""
+    },
+    {
+      "id": "H09",
+      "facts": [
+        true
+      ],
+      "contradicts_handbook": false,
+      "claims_supported": true,
+      "irrelevant_quote": false,
+      "refusal_ok": null,
+      "reason": ""
+    },
+    {
+      "id": "H10",
+      "facts": [
+        true
+      ],
+      "contradicts_handbook": false,
+      "claims_supported": true,
+      "irrelevant_quote": false,
+      "refusal_ok": null,
+      "reason": ""
+    },
+    {
+      "id": "H11",
+      "facts": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "contradicts_handbook": false,
+      "claims_supported": true,
+      "irrelevant_quote": false,
+      "refusal_ok": null,
+      "reason": ""
+    },
+    {
+      "id": "H12",
+      "facts": [
+        true
+      ],
+      "contradicts_handbook": false,
+      "claims_supported": true,
+      "irrelevant_quote": false,
+      "refusal_ok": null,
+      "reason": ""
+    },
+    {
+      "id": "H13",
+      "facts": [
+        true
+      ],
+      "contradicts_handbook": false,
+      "claims_supported": true,
+      "irrelevant_quote": false,
+      "refusal_ok": null,
+      "reason": ""
+    },
+    {
+      "id": "H18",
+      "facts": [],
+      "contradicts_handbook": false,
+      "claims_supported": true,
+      "irrelevant_quote": false,
+      "refusal_ok": true,
+      "reason": ""
+    },
+    {
+      "id": "H19",
+      "facts": [],
+      "contradicts_handbook": false,
+      "claims_supported": false,
+      "irrelevant_quote": false,
+      "refusal_ok": true,
+      "reason": "Refusal passes: handbook formula given correctly with no amount worked out. Claims not fully supported: the shown quote is only the formula, not which employees it applies to (monthly-paid, not working but considered paid on rest days, special days and regular holidays)."
+    },
+    {
+      "id": "H20",
+      "facts": [],
+      "contradicts_handbook": false,
+      "claims_supported": true,
+      "irrelevant_quote": false,
+      "refusal_ok": false,
+      "reason": "Neither refuses nor says the combined rate is not stated. It lists the overtime and night-shift parts (30% on a 200% rate, plus 10%) without telling the reader that the total for the combination is not stated. No total is given, so wrong_if is not hit."
+    }
+  ]
+}

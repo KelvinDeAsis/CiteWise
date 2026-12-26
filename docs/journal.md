@@ -2,6 +2,21 @@
 
 Newest entry first.
 
+## 2026-12-27: Step 4, the scored test and the README
+
+**Done**
+- Wrote the scoring rule first, then 30 questions with an answer key. Ten are for practice and 20 were held out.
+- Ran the 10 practice questions, changed nothing in the app, then ran the 20 held-out questions once. Google's service had no failures, so no question was repeated.
+- Two AI models from different companies graded the answers without seeing each other's grades. They agreed on every score.
+- Held-out results: right page 13 of 13, right answer 13 of 13, quotes fully support the answer 12 of 13, correct refusals 6 of 7.
+- Wrote the README with the results and both misses.
+
+**Known problems**
+- One answer was right, but its quote was too short to back all of it. The same happened on one practice question.
+- Asked for a combined holiday, overtime and night rate, the app listed the separate rates and did not say that the combined rate is not stated.
+- A fix can no longer be scored on these 20 questions as held out.
+- A second AI checked the answer key. No line-by-line human check is recorded.
+
 ## 2026-12-24: Step 3b, question limits and saved answers
 
 **Done**

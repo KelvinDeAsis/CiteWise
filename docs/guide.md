@@ -23,7 +23,7 @@ The example questions skip all of this. Their answers were made earlier by the s
 | 2 | Search again on weak results, and say when support is missing | Done |
 | 3a | Easier page: example questions, calm colors, invite link | Done |
 | 3b | Usage limits and saved example answers | Done |
-| 4 | Test with 30 questions, and the README | To do |
+| 4 | Test with 30 questions, and the README | Done |
 | 5 | Public website and a 30-second recording | To do |
 
 ## Choices and reasons

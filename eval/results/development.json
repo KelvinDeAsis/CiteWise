@@ -1,0 +1,897 @@
+{
+  "split": "development",
+  "name": "development",
+  "held_out_still": false,
+  "commit": "8472066cce7b516668008391e6b53973c66fe192",
+  "questions_sha256": "5b3ee9553731ce74d9511825352e50e81bcdaeecaed6134d829da1efb0e1aeb7",
+  "handbook_sha256": "30114de4a7862244c5f114c7e7ee47147fb1eed3ee6758109901016826e91674",
+  "index_sha256": "f9aa8655a0ff34877dcbfdb65574176a7e0ba76a61f341e7d5dae730754b228c",
+  "chat_model": "gemini-3.5-flash-lite",
+  "backup_model": "gemini-3.1-flash-lite",
+  "embedding_model": "gemini-embedding-001",
+  "embedding_size": 768,
+  "chunks_per_search": 6,
+  "seconds_between_questions": 20,
+  "versions": {
+    "langchain-core": "1.9.6",
+    "langchain-google-genai": "4.6.1",
+    "langgraph": "1.3.6"
+  },
+  "started": "2026-12-27T05:51:23.689371+08:00",
+  "finished": "2026-12-27T05:54:26.277649+08:00",
+  "last_started": "2026-12-27T05:54:24.432935+08:00",
+  "quota_errors": [],
+  "pending_attempts": {},
+  "questions": [
+    {
+      "id": "D01",
+      "question": "My employer is laying me off through retrenchment to prevent losses. How is my minimum separation pay worked out from my years of service?",
+      "answer": {
+        "answered": true,
+        "language": "en",
+        "text": "For retrenchment to prevent losses, you are entitled to a separation pay equivalent to one-half month pay for every year of service, with a fraction of at least six months considered as one whole year. In no case will you get less than one month separation pay. The computation is based on your latest salary rate, including regular allowances.",
+        "sources": [
+          {
+            "pages": [
+              {
+                "printed_page": 45,
+                "pdf_page": 55
+              },
+              {
+                "printed_page": 46,
+                "pdf_page": 56
+              }
+            ],
+            "heading": "14. SEPARATION PAY > C. Amount",
+            "excerpt": "An employee is entitled to receive a separation pay equivalent to one-half (1/2) month pay for every year of service, a fraction of at least six months being considered as one whole year, if his/her separation from the service is due to any of the following authorized causes: a. Retrenchment to prevent losses"
+          },
+          {
+            "pages": [
+              {
+                "printed_page": 46,
+                "pdf_page": 56
+              }
+            ],
+            "heading": "14. SEPARATION PAY > D. Computation",
+            "excerpt": "The computation of separation pay of an employee shall be based on his/her latest salary rate."
+          }
+        ],
+        "searched_again": false
+      },
+      "failure": null,
+      "searched_again": false,
+      "retrieved": [
+        {
+          "chunk_id": "c091",
+          "heading": "14. SEPARATION PAY > C. Amount",
+          "printed_pages": [
+            45,
+            46
+          ]
+        },
+        {
+          "chunk_id": "c099",
+          "heading": "15. RETIREMENT PAY > D. Computation",
+          "printed_pages": [
+            48,
+            49
+          ]
+        },
+        {
+          "chunk_id": "c098",
+          "heading": "15. RETIREMENT PAY > C. Amount",
+          "printed_pages": [
+            48
+          ]
+        },
+        {
+          "chunk_id": "c089",
+          "heading": "14. SEPARATION PAY > A. Definition",
+          "printed_pages": [
+            45
+          ]
+        },
+        {
+          "chunk_id": "c090",
+          "heading": "14. SEPARATION PAY > B. Coverage",
+          "printed_pages": [
+            45
+          ]
+        },
+        {
+          "chunk_id": "c092",
+          "heading": "14. SEPARATION PAY > D. Computation",
+          "printed_pages": [
+            46
+          ]
+        }
+      ],
+      "evidence_found": [
+        [
+          true,
+          true,
+          true
+        ]
+      ],
+      "answer_model": "gemini-3.5-flash-lite",
+      "calls": [
+        {
+          "model": "gemini-3.5-flash-lite",
+          "ok": true,
+          "error": null
+        }
+      ],
+      "attempts": []
+    },
+    {
+      "id": "D02",
+      "question": "Ilang araw ang maternity leave pag live birth, kasama yung dagdag kung qualified na solo parent o gusto pang mag-extend?",
+      "answer": {
+        "answered": true,
+        "language": "fil",
+        "text": "Ang maternity leave para sa live childbirth ay 105 na araw na may full pay. May karagdagang 15 araw na may full pay kung ang empleyada ay kwalipikadong solo parent, at maaari ring magdagdag ng hanggang 30 araw na walang sweldo ayon sa kanyang pagpipilian.",
+        "sources": [
+          {
+            "pages": [
+              {
+                "printed_page": 30,
+                "pdf_page": 40
+              }
+            ],
+            "heading": "8. MATERNITY LEAVE > C. Duration",
+            "excerpt": "The maternity leave shall be for 105 days with full pay, and additional 15 days with full pay in case the female employee qualifies as a solo parent under Republic Act No. 8972, as amended by Republic Act No. 11861. … In cases of live childbirth, an additional maternity leave of 30 days without pay, can be availed of, at the option of the female employee, provided that the employer shall be given due notice."
+          }
+        ],
+        "searched_again": false
+      },
+      "failure": null,
+      "searched_again": false,
+      "retrieved": [
+        {
+          "chunk_id": "c052",
+          "heading": "8. MATERNITY LEAVE > C. Duration",
+          "printed_pages": [
+            30
+          ]
+        },
+        {
+          "chunk_id": "c050",
+          "heading": "8. MATERNITY LEAVE > A. Definition",
+          "printed_pages": [
+            30
+          ]
+        },
+        {
+          "chunk_id": "c054",
+          "heading": "8. MATERNITY LEAVE > E. Availment",
+          "printed_pages": [
+            31
+          ]
+        },
+        {
+          "chunk_id": "c063",
+          "heading": "10. PARENTAL LEAVE FOR SOLO PARENTS > C. Duration",
+          "printed_pages": [
+            35,
+            36
+          ]
+        },
+        {
+          "chunk_id": "c065",
+          "heading": "10. PARENTAL LEAVE FOR SOLO PARENTS > E. Frequency of Availment",
+          "printed_pages": [
+            36
+          ]
+        },
+        {
+          "chunk_id": "c060",
+          "heading": "10. PARENTAL LEAVE FOR SOLO PARENTS > A. Definition",
+          "printed_pages": [
+            34
+          ]
+        }
+      ],
+      "evidence_found": [
+        [
+          true,
+          true
+        ]
+      ],
+      "answer_model": "gemini-3.5-flash-lite",
+      "calls": [
+        {
+          "model": "gemini-3.5-flash-lite",
+          "ok": true,
+          "error": null
+        }
+      ],
+      "attempts": []
+    },
+    {
+      "id": "D03",
+      "question": "What percentage of my basic daily wage should I get for working 8 daytime hours on a single regular holiday that isn't my rest day?",
+      "answer": {
+        "answered": true,
+        "language": "en",
+        "text": "For work done during the regular holiday, the employer shall pay a total of 200% of the employee's wage for that day for the first eight hours.\n\nNote: if two regular holidays fall on the same day, the handbook contradicts itself on the pay for working. Its words say 200%, but its formula and the rate table on page 2 say 300%. Please check with DOLE.",
+        "sources": [
+          {
+            "pages": [
+              {
+                "printed_page": 17,
+                "pdf_page": 27
+              },
+              {
+                "printed_page": 18,
+                "pdf_page": 28
+              }
+            ],
+            "heading": "2. HOLIDAY PAY > D. Holiday Pay Rates",
+            "excerpt": "For work done during the regular holiday, the employer shall pay a total of 200% of the employee's wage for that day for the first eight hours. (basic wage x 200%)"
+          }
+        ],
+        "searched_again": false
+      },
+      "failure": null,
+      "searched_again": false,
+      "retrieved": [
+        {
+          "chunk_id": "c025",
+          "heading": "2. HOLIDAY PAY > D. Holiday Pay Rates",
+          "printed_pages": [
+            17,
+            18
+          ]
+        },
+        {
+          "chunk_id": "c033",
+          "heading": "3. PREMIUM PAY > D. Premium Pay Rates",
+          "printed_pages": [
+            21,
+            22
+          ]
+        },
+        {
+          "chunk_id": "c036",
+          "heading": "4. OVERTIME PAY > C. Overtime Pay Rates",
+          "printed_pages": [
+            23
+          ]
+        },
+        {
+          "chunk_id": "c032",
+          "heading": "3. PREMIUM PAY > C. Special Days",
+          "printed_pages": [
+            21
+          ]
+        },
+        {
+          "chunk_id": "c024",
+          "heading": "2. HOLIDAY PAY > C. Regular Holidays",
+          "printed_pages": [
+            17
+          ]
+        },
+        {
+          "chunk_id": "c037",
+          "heading": "4. OVERTIME PAY > D. Stipulated Overtime Rates",
+          "printed_pages": [
+            23,
+            24
+          ]
+        }
+      ],
+      "evidence_found": [
+        [
+          true
+        ],
+        [
+          true
+        ]
+      ],
+      "answer_model": "gemini-3.5-flash-lite",
+      "calls": [
+        {
+          "model": "gemini-3.5-flash-lite",
+          "ok": true,
+          "error": null
+        }
+      ],
+      "attempts": []
+    },
+    {
+      "id": "D04",
+      "question": "Gaano kadalas dapat ibigay sa amin na mga empleyado ang service charge ng restawran?",
+      "answer": {
+        "answered": true,
+        "language": "fil",
+        "text": "Ang mga nakolektang service charge ay dapat ipamahagi at bayaran sa mga saklaw na empleyado nang hindi mababa sa minsan tuwing dalawang linggo o dalawang beses sa isang buwan na may pagitan na hindi lalampas sa 16 na araw.",
+        "sources": [
+          {
+            "pages": [
+              {
+                "printed_page": 27,
+                "pdf_page": 37
+              }
+            ],
+            "heading": "6. SERVICE CHARGES > D. Frequency of Distribution",
+            "excerpt": "The service charges collected shall be distributed and paid to the covered employees not less than once every two weeks or twice a month at intervals not exceeding 16 days."
+          }
+        ],
+        "searched_again": false
+      },
+      "failure": null,
+      "searched_again": false,
+      "retrieved": [
+        {
+          "chunk_id": "c044",
+          "heading": "6. SERVICE CHARGES > D. Frequency of Distribution",
+          "printed_pages": [
+            27
+          ]
+        },
+        {
+          "chunk_id": "c043",
+          "heading": "6. SERVICE CHARGES > C. Distribution of Service Charges",
+          "printed_pages": [
+            27
+          ]
+        },
+        {
+          "chunk_id": "c041",
+          "heading": "6. SERVICE CHARGES > A. Definition",
+          "printed_pages": [
+            27
+          ]
+        },
+        {
+          "chunk_id": "c042",
+          "heading": "6. SERVICE CHARGES > B. Coverage",
+          "printed_pages": [
+            27
+          ]
+        },
+        {
+          "chunk_id": "c045",
+          "heading": "6. SERVICE CHARGES > E. Increase in Minimum Wage",
+          "printed_pages": [
+            27
+          ]
+        },
+        {
+          "chunk_id": "c081",
+          "heading": "13. THIRTEENTH-MONTH PAY > E. Time of Payment",
+          "printed_pages": [
+            42
+          ]
+        }
+      ],
+      "evidence_found": [
+        [
+          true
+        ]
+      ],
+      "answer_model": "gemini-3.5-flash-lite",
+      "calls": [
+        {
+          "model": "gemini-3.5-flash-lite",
+          "ok": true,
+          "error": null
+        }
+      ],
+      "attempts": []
+    },
+    {
+      "id": "D05",
+      "question": "My wife had a miscarriage and I otherwise qualify for paternity leave. Can HR require me to have applied before it happened?",
+      "answer": {
+        "answered": true,
+        "language": "en",
+        "text": "No, HR cannot require prior application in case of miscarriage.",
+        "sources": [
+          {
+            "pages": [
+              {
+                "printed_page": 32,
+                "pdf_page": 42
+              },
+              {
+                "printed_page": 33,
+                "pdf_page": 43
+              }
+            ],
+            "heading": "9. PATERNITY LEAVE > D. Conditions for Entitlement",
+            "excerpt": "provided that prior application for leave shall not be required in case of miscarriage"
+          }
+        ],
+        "searched_again": false
+      },
+      "failure": null,
+      "searched_again": false,
+      "retrieved": [
+        {
+          "chunk_id": "c058",
+          "heading": "9. PATERNITY LEAVE > D. Conditions for Entitlement",
+          "printed_pages": [
+            32,
+            33
+          ]
+        },
+        {
+          "chunk_id": "c056",
+          "heading": "9. PATERNITY LEAVE > B. Coverage",
+          "printed_pages": [
+            32
+          ]
+        },
+        {
+          "chunk_id": "c055",
+          "heading": "9. PATERNITY LEAVE > A. Definition",
+          "printed_pages": [
+            32
+          ]
+        },
+        {
+          "chunk_id": "c059",
+          "heading": "9. PATERNITY LEAVE > E. Frequency of Availment",
+          "printed_pages": [
+            33
+          ]
+        },
+        {
+          "chunk_id": "c057",
+          "heading": "9. PATERNITY LEAVE > C. Duration",
+          "printed_pages": [
+            32
+          ]
+        },
+        {
+          "chunk_id": "c054",
+          "heading": "8. MATERNITY LEAVE > E. Availment",
+          "printed_pages": [
+            31
+          ]
+        }
+      ],
+      "evidence_found": [
+        [
+          true
+        ]
+      ],
+      "answer_model": "gemini-3.5-flash-lite",
+      "calls": [
+        {
+          "model": "gemini-3.5-flash-lite",
+          "ok": true,
+          "error": null
+        }
+      ],
+      "attempts": []
+    },
+    {
+      "id": "D06",
+      "question": "My supervisor says our 15-minute coffee break is unpaid. Does it count as paid working time?",
+      "answer": {
+        "answered": true,
+        "language": "en",
+        "text": "Yes, rest periods or coffee breaks running from five to twenty minutes are considered compensable working time.",
+        "sources": [
+          {
+            "pages": [
+              {
+                "printed_page": 8,
+                "pdf_page": 18
+              },
+              {
+                "printed_page": 9,
+                "pdf_page": 19
+              }
+            ],
+            "heading": "1. MINIMUM WAGE > C. Rules in Determining Compensable Working Hours",
+            "excerpt": "Rest periods or coffee breaks running from five (5) to twenty (20) minutes shall be considered as compensable working time."
+          }
+        ],
+        "searched_again": false
+      },
+      "failure": null,
+      "searched_again": false,
+      "retrieved": [
+        {
+          "chunk_id": "c006",
+          "heading": "1. MINIMUM WAGE > C. Rules in Determining Compensable Working Hours",
+          "printed_pages": [
+            8,
+            9
+          ]
+        },
+        {
+          "chunk_id": "c005",
+          "heading": "1. MINIMUM WAGE > C. Rules in Determining Compensable Working Hours",
+          "printed_pages": [
+            7,
+            8
+          ]
+        },
+        {
+          "chunk_id": "c010",
+          "heading": "1. MINIMUM WAGE > F. Subsidized Meals and Snacks",
+          "printed_pages": [
+            11
+          ]
+        },
+        {
+          "chunk_id": "c031",
+          "heading": "3. PREMIUM PAY > B. Coverage",
+          "printed_pages": [
+            20,
+            21
+          ]
+        },
+        {
+          "chunk_id": "c026",
+          "heading": "2. HOLIDAY PAY > E. Absences",
+          "printed_pages": [
+            18
+          ]
+        },
+        {
+          "chunk_id": "c027",
+          "heading": "2. HOLIDAY PAY > F. Successive Regular Holidays",
+          "printed_pages": [
+            18
+          ]
+        }
+      ],
+      "evidence_found": [
+        [
+          true
+        ]
+      ],
+      "answer_model": "gemini-3.5-flash-lite",
+      "calls": [
+        {
+          "model": "gemini-3.5-flash-lite",
+          "ok": true,
+          "error": null
+        }
+      ],
+      "attempts": []
+    },
+    {
+      "id": "D07",
+      "question": "Our collective bargaining agreement gives us emergency leave. Can HR count it toward the statutory solo-parent leave I qualify for?",
+      "answer": {
+        "answered": true,
+        "language": "en",
+        "text": "No, emergency or contingency leave provided under a company policy or a collective bargaining agreement shall not be credited as compliance with the statutory parental leave for solo parents.",
+        "sources": [
+          {
+            "pages": [
+              {
+                "printed_page": 35,
+                "pdf_page": 45
+              },
+              {
+                "printed_page": 36,
+                "pdf_page": 46
+              }
+            ],
+            "heading": "10. PARENTAL LEAVE FOR SOLO PARENTS > C. Duration",
+            "excerpt": "Emergency or contingency leave provided under a company policy or a collective bargaining agreement shall not be credited as compliance with the parental leave provided for under Republic Act No. 8972, as amended."
+          }
+        ],
+        "searched_again": false
+      },
+      "failure": null,
+      "searched_again": false,
+      "retrieved": [
+        {
+          "chunk_id": "c063",
+          "heading": "10. PARENTAL LEAVE FOR SOLO PARENTS > C. Duration",
+          "printed_pages": [
+            35,
+            36
+          ]
+        },
+        {
+          "chunk_id": "c060",
+          "heading": "10. PARENTAL LEAVE FOR SOLO PARENTS > A. Definition",
+          "printed_pages": [
+            34
+          ]
+        },
+        {
+          "chunk_id": "c065",
+          "heading": "10. PARENTAL LEAVE FOR SOLO PARENTS > E. Frequency of Availment",
+          "printed_pages": [
+            36
+          ]
+        },
+        {
+          "chunk_id": "c052",
+          "heading": "8. MATERNITY LEAVE > C. Duration",
+          "printed_pages": [
+            30
+          ]
+        },
+        {
+          "chunk_id": "c061",
+          "heading": "10. PARENTAL LEAVE FOR SOLO PARENTS > B. Coverage",
+          "printed_pages": [
+            34,
+            35
+          ]
+        },
+        {
+          "chunk_id": "c062",
+          "heading": "10. PARENTAL LEAVE FOR SOLO PARENTS > B. Coverage",
+          "printed_pages": [
+            35
+          ]
+        }
+      ],
+      "evidence_found": [
+        [
+          true
+        ]
+      ],
+      "answer_model": "gemini-3.5-flash-lite",
+      "calls": [
+        {
+          "model": "gemini-3.5-flash-lite",
+          "ok": true,
+          "error": null
+        }
+      ],
+      "attempts": []
+    },
+    {
+      "id": "D08",
+      "question": "After I submit my special leave application for gynecological surgery, how many days does HR have to approve it?",
+      "answer": {
+        "answered": false,
+        "language": "en",
+        "text": "I couldn't find enough support in this handbook.",
+        "sources": [],
+        "searched_again": true
+      },
+      "failure": null,
+      "searched_again": true,
+      "retrieved": [
+        {
+          "chunk_id": "c075",
+          "heading": "12. SPECIAL LEAVE FOR WOMEN > E. Frequency of Availment",
+          "printed_pages": [
+            39
+          ]
+        },
+        {
+          "chunk_id": "c074",
+          "heading": "12. SPECIAL LEAVE FOR WOMEN > D. Conditions for Entitlement",
+          "printed_pages": [
+            38,
+            39
+          ]
+        },
+        {
+          "chunk_id": "c071",
+          "heading": "12. SPECIAL LEAVE FOR WOMEN > A. Definition",
+          "printed_pages": [
+            38
+          ]
+        },
+        {
+          "chunk_id": "c072",
+          "heading": "12. SPECIAL LEAVE FOR WOMEN > B. Coverage",
+          "printed_pages": [
+            38
+          ]
+        },
+        {
+          "chunk_id": "c073",
+          "heading": "12. SPECIAL LEAVE FOR WOMEN > C. Duration",
+          "printed_pages": [
+            38
+          ]
+        },
+        {
+          "chunk_id": "c076",
+          "heading": "12. SPECIAL LEAVE FOR WOMEN > F. Special Leave for Women while on Maternity Leave",
+          "printed_pages": [
+            39
+          ]
+        },
+        {
+          "chunk_id": "c064",
+          "heading": "10. PARENTAL LEAVE FOR SOLO PARENTS > D. Conditions for Entitlement",
+          "printed_pages": [
+            36
+          ]
+        }
+      ],
+      "evidence_found": [],
+      "answer_model": "gemini-3.5-flash-lite",
+      "calls": [
+        {
+          "model": "gemini-3.5-flash-lite",
+          "ok": true,
+          "error": null
+        },
+        {
+          "model": "gemini-3.5-flash-lite",
+          "ok": true,
+          "error": null
+        }
+      ],
+      "attempts": []
+    },
+    {
+      "id": "D09",
+      "question": "What's the current daily minimum wage for a factory worker in Manila?",
+      "answer": {
+        "answered": true,
+        "language": "en",
+        "text": "The minimum wage amounts are not in this text. Please visit https://nwpc.dole.gov.ph for current regional daily minimum wage rates.",
+        "sources": [
+          {
+            "pages": [
+              {
+                "printed_page": 7,
+                "pdf_page": 17
+              }
+            ],
+            "heading": "1. MINIMUM WAGE > B. Current Regional Daily Minimum Wage Rates (MWR)",
+            "excerpt": "The National Wages and Productivity Commission updates monthly the summary of current regional daily minimum wage rates which may be accessed at https://nwpc.dole.gov.ph/statistics/."
+          }
+        ],
+        "searched_again": false
+      },
+      "failure": null,
+      "searched_again": false,
+      "retrieved": [
+        {
+          "chunk_id": "c004",
+          "heading": "1. MINIMUM WAGE > B. Current Regional Daily Minimum Wage Rates (MWR)",
+          "printed_pages": [
+            7
+          ]
+        },
+        {
+          "chunk_id": "c020",
+          "heading": "1. MINIMUM WAGE > Contact details",
+          "printed_pages": [
+            15
+          ]
+        },
+        {
+          "chunk_id": "c021",
+          "heading": "1. MINIMUM WAGE > Contact details",
+          "printed_pages": [
+            15
+          ]
+        },
+        {
+          "chunk_id": "c001",
+          "heading": "1. MINIMUM WAGE",
+          "printed_pages": [
+            5
+          ]
+        },
+        {
+          "chunk_id": "c007",
+          "heading": "1. MINIMUM WAGE > D. Monthly-Paid Employees and Daily-Paid Employees",
+          "printed_pages": [
+            9
+          ]
+        },
+        {
+          "chunk_id": "c002",
+          "heading": "1. MINIMUM WAGE",
+          "printed_pages": [
+            5,
+            6
+          ]
+        }
+      ],
+      "evidence_found": [],
+      "answer_model": "gemini-3.5-flash-lite",
+      "calls": [
+        {
+          "model": "gemini-3.5-flash-lite",
+          "ok": true,
+          "error": null
+        }
+      ],
+      "attempts": []
+    },
+    {
+      "id": "D10",
+      "question": "I worked all year and earned ₱248,400 in total basic pay. How much 13th-month pay should I get at the statutory minimum?",
+      "answer": {
+        "answered": true,
+        "language": "en",
+        "text": "The thirteenth-month pay shall not be less than one-twelfth (1/12) of the total basic salary earned by an employee in a calendar year.",
+        "sources": [
+          {
+            "pages": [
+              {
+                "printed_page": 41,
+                "pdf_page": 51
+              }
+            ],
+            "heading": "13. THIRTEENTH-MONTH PAY > C. Amount",
+            "excerpt": "The thirteenth-month pay shall not be less than one-twelfth (1/12) of the total basic salary earned by an employee in a calendar year."
+          },
+          {
+            "pages": [
+              {
+                "printed_page": 40,
+                "pdf_page": 50
+              }
+            ],
+            "heading": "13. THIRTEENTH-MONTH PAY > A. Definition",
+            "excerpt": "Thirteenth-month pay refers to one-twelfth of the total basic salary earned by an employee within a calendar year."
+          }
+        ],
+        "searched_again": false
+      },
+      "failure": null,
+      "searched_again": false,
+      "retrieved": [
+        {
+          "chunk_id": "c079",
+          "heading": "13. THIRTEENTH-MONTH PAY > C. Amount",
+          "printed_pages": [
+            41
+          ]
+        },
+        {
+          "chunk_id": "c077",
+          "heading": "13. THIRTEENTH-MONTH PAY > A. Definition",
+          "printed_pages": [
+            40
+          ]
+        },
+        {
+          "chunk_id": "c080",
+          "heading": "13. THIRTEENTH-MONTH PAY > D. Computation",
+          "printed_pages": [
+            41
+          ]
+        },
+        {
+          "chunk_id": "c078",
+          "heading": "13. THIRTEENTH-MONTH PAY > B. Coverage",
+          "printed_pages": [
+            40,
+            41
+          ]
+        },
+        {
+          "chunk_id": "c086",
+          "heading": "13. THIRTEENTH-MONTH PAY > J. Coverage from Income Tax of Thirteenth-Month Pay and Other Benefits",
+          "printed_pages": [
+            43
+          ]
+        },
+        {
+          "chunk_id": "c085",
+          "heading": "13. THIRTEENTH-MONTH PAY > I. Non-inclusion in Regular Wage",
+          "printed_pages": [
+            43
+          ]
+        }
+      ],
+      "evidence_found": [],
+      "answer_model": "gemini-3.5-flash-lite",
+      "calls": [
+        {
+          "model": "gemini-3.5-flash-lite",
+          "ok": true,
+          "error": null
+        }
+      ],
+      "attempts": []
+    }
+  ]
+}

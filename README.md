@@ -36,11 +36,26 @@ Gemini answers from the passages it gets or says they aren't enough. If it sugge
 
 ## Test results
 
-<!-- SCORES -->
+The app was scored once on 20 held-out questions on December 27, 2026. Nothing in the app was changed between the 10 practice questions and this run.
 
-The evaluation uses 30 questions. Ten are for improving the app, and 20 are set aside for one scored run after the app is frozen. See the [scoring rules](eval/README.md).
+| Score | Passed | 95% interval |
+| --- | --- | --- |
+| Right page found | 13 of 13 | 77–100% |
+| Right page cited | 13 of 13 | 77–100% |
+| Right answer | 13 of 13 | 77–100% |
+| Quotes fully support the answer | 12 of 13 | 67–99% |
+| Correctly declined to answer | 6 of 7 | 49–97% |
 
-<!-- KEY CHECK -->
+The two misses:
+
+- **H07:** an answer about retirement fund shortfalls was right, but its quote was too short to back all of it.
+- **H20:** the app listed separate holiday, overtime and night rates. It should have said that the handbook's text gives no combined rate.
+
+With so few questions the intervals are wide, so read the counts and not only the rates. Only four of the 20 questions were in Filipino or Taglish.
+
+Code checked the pages. Two AI models from different companies, Claude Opus 5.6 and GPT-6.3 Astra, graded the answers separately, and an answer passed only if both agreed. A second AI checked the answer key against the handbook. No line-by-line human check of the key is recorded.
+
+See the [scoring rules](eval/README.md), the [questions and key](eval/questions.json), and [every reply and grade](eval/results/).
 
 ## Limits
 

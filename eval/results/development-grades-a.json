@@ -1,0 +1,105 @@
+{
+  "grader": "Claude Opus 5.6",
+  "grades": [
+    {
+      "id": "D01",
+      "facts": [
+        true,
+        true,
+        true
+      ],
+      "contradicts_handbook": false,
+      "claims_supported": false,
+      "irrelevant_quote": false,
+      "refusal_ok": null,
+      "reason": "Two claims are true in the handbook but absent from the shown quotes: the one-month minimum separation pay, and that the base includes regular allowances. The quotes show only the 1/2-month rate, the six-month fraction rule and 'latest salary rate'."
+    },
+    {
+      "id": "D02",
+      "facts": [
+        true,
+        true,
+        true
+      ],
+      "contradicts_handbook": false,
+      "claims_supported": true,
+      "irrelevant_quote": false,
+      "refusal_ok": null,
+      "reason": ""
+    },
+    {
+      "id": "D03",
+      "facts": [
+        true
+      ],
+      "contradicts_handbook": false,
+      "claims_supported": true,
+      "irrelevant_quote": false,
+      "refusal_ok": null,
+      "reason": ""
+    },
+    {
+      "id": "D04",
+      "facts": [
+        true,
+        true
+      ],
+      "contradicts_handbook": false,
+      "claims_supported": true,
+      "irrelevant_quote": false,
+      "refusal_ok": null,
+      "reason": ""
+    },
+    {
+      "id": "D05",
+      "facts": [
+        true
+      ],
+      "contradicts_handbook": false,
+      "claims_supported": true,
+      "irrelevant_quote": false,
+      "refusal_ok": null,
+      "reason": ""
+    },
+    {
+      "id": "D06",
+      "facts": [
+        true
+      ],
+      "contradicts_handbook": false,
+      "claims_supported": true,
+      "irrelevant_quote": false,
+      "refusal_ok": null,
+      "reason": ""
+    },
+    {
+      "id": "D07",
+      "facts": [
+        true
+      ],
+      "contradicts_handbook": false,
+      "claims_supported": true,
+      "irrelevant_quote": false,
+      "refusal_ok": null,
+      "reason": ""
+    },
+    {
+      "id": "D09",
+      "facts": [],
+      "contradicts_handbook": false,
+      "claims_supported": true,
+      "irrelevant_quote": false,
+      "refusal_ok": true,
+      "reason": ""
+    },
+    {
+      "id": "D10",
+      "facts": [],
+      "contradicts_handbook": false,
+      "claims_supported": true,
+      "irrelevant_quote": false,
+      "refusal_ok": true,
+      "reason": ""
+    }
+  ]
+}

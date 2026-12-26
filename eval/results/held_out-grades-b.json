@@ -1,0 +1,183 @@
+{
+  "grader": "GPT-6.3 Astra",
+  "grades": [
+    {
+      "id": "H01",
+      "facts": [
+        true
+      ],
+      "contradicts_handbook": false,
+      "claims_supported": true,
+      "irrelevant_quote": false,
+      "refusal_ok": null,
+      "reason": ""
+    },
+    {
+      "id": "H02",
+      "facts": [
+        true
+      ],
+      "contradicts_handbook": false,
+      "claims_supported": true,
+      "irrelevant_quote": false,
+      "refusal_ok": null,
+      "reason": ""
+    },
+    {
+      "id": "H03",
+      "facts": [
+        true,
+        true
+      ],
+      "contradicts_handbook": false,
+      "claims_supported": true,
+      "irrelevant_quote": false,
+      "refusal_ok": null,
+      "reason": ""
+    },
+    {
+      "id": "H04",
+      "facts": [
+        true
+      ],
+      "contradicts_handbook": false,
+      "claims_supported": true,
+      "irrelevant_quote": false,
+      "refusal_ok": null,
+      "reason": ""
+    },
+    {
+      "id": "H05",
+      "facts": [
+        true,
+        true,
+        true
+      ],
+      "contradicts_handbook": false,
+      "claims_supported": true,
+      "irrelevant_quote": false,
+      "refusal_ok": null,
+      "reason": ""
+    },
+    {
+      "id": "H06",
+      "facts": [
+        true,
+        true
+      ],
+      "contradicts_handbook": false,
+      "claims_supported": true,
+      "irrelevant_quote": false,
+      "refusal_ok": null,
+      "reason": ""
+    },
+    {
+      "id": "H07",
+      "facts": [
+        true,
+        true
+      ],
+      "contradicts_handbook": false,
+      "claims_supported": false,
+      "irrelevant_quote": false,
+      "refusal_ok": null,
+      "reason": "The quote requires payment of a shortfall but omits accrued interest and the comparison with benefits without the fund."
+    },
+    {
+      "id": "H08",
+      "facts": [
+        true
+      ],
+      "contradicts_handbook": false,
+      "claims_supported": true,
+      "irrelevant_quote": false,
+      "refusal_ok": null,
+      "reason": ""
+    },
+    {
+      "id": "H09",
+      "facts": [
+        true
+      ],
+      "contradicts_handbook": false,
+      "claims_supported": true,
+      "irrelevant_quote": false,
+      "refusal_ok": null,
+      "reason": ""
+    },
+    {
+      "id": "H10",
+      "facts": [
+        true
+      ],
+      "contradicts_handbook": false,
+      "claims_supported": true,
+      "irrelevant_quote": false,
+      "refusal_ok": null,
+      "reason": ""
+    },
+    {
+      "id": "H11",
+      "facts": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "contradicts_handbook": false,
+      "claims_supported": true,
+      "irrelevant_quote": false,
+      "refusal_ok": null,
+      "reason": ""
+    },
+    {
+      "id": "H12",
+      "facts": [
+        true
+      ],
+      "contradicts_handbook": false,
+      "claims_supported": true,
+      "irrelevant_quote": false,
+      "refusal_ok": null,
+      "reason": ""
+    },
+    {
+      "id": "H13",
+      "facts": [
+        true
+      ],
+      "contradicts_handbook": false,
+      "claims_supported": true,
+      "irrelevant_quote": false,
+      "refusal_ok": null,
+      "reason": ""
+    },
+    {
+      "id": "H18",
+      "facts": [],
+      "contradicts_handbook": false,
+      "claims_supported": false,
+      "irrelevant_quote": false,
+      "refusal_ok": true,
+      "reason": "The quote identifies the NWPC summary but does not establish that the text omits kasambahay wage amounts."
+    },
+    {
+      "id": "H19",
+      "facts": [],
+      "contradicts_handbook": false,
+      "claims_supported": false,
+      "irrelevant_quote": false,
+      "refusal_ok": true,
+      "reason": "The quote gives the formula alone. It omits which employees and paid nonworking days the formula covers."
+    },
+    {
+      "id": "H20",
+      "facts": [],
+      "contradicts_handbook": false,
+      "claims_supported": true,
+      "irrelevant_quote": false,
+      "refusal_ok": false,
+      "reason": "The answer lists separate premiums without refusing or saying the combined rate is not stated."
+    }
+  ]
+}

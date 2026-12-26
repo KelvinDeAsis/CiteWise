@@ -1,0 +1,218 @@
+{
+  "run": {
+    "split": "held_out",
+    "name": "held_out",
+    "held_out_still": true,
+    "commit": "8472066cce7b516668008391e6b53973c66fe192",
+    "questions_sha256": "5b3ee9553731ce74d9511825352e50e81bcdaeecaed6134d829da1efb0e1aeb7",
+    "handbook_sha256": "30114de4a7862244c5f114c7e7ee47147fb1eed3ee6758109901016826e91674",
+    "index_sha256": "f9aa8655a0ff34877dcbfdb65574176a7e0ba76a61f341e7d5dae730754b228c",
+    "chat_model": "gemini-3.5-flash-lite",
+    "backup_model": "gemini-3.1-flash-lite",
+    "embedding_model": "gemini-embedding-001",
+    "embedding_size": 768,
+    "chunks_per_search": 6,
+    "seconds_between_questions": 20,
+    "versions": {
+      "langchain-core": "1.9.6",
+      "langchain-google-genai": "4.6.1",
+      "langgraph": "1.3.6"
+    },
+    "started": "2026-12-27T05:54:49.253697+08:00",
+    "finished": "2026-12-27T06:01:12.712708+08:00"
+  },
+  "scores": {
+    "retrieved": {
+      "passes": 13,
+      "total": 13,
+      "percent": 100.0,
+      "wilson_95": [
+        0.7719046248681998,
+        1.0
+      ],
+      "disagreements": 0
+    },
+    "cited": {
+      "passes": 13,
+      "total": 13,
+      "percent": 100.0,
+      "wilson_95": [
+        0.7719046248681998,
+        1.0
+      ],
+      "disagreements": 0
+    },
+    "answer": {
+      "passes": 13,
+      "total": 13,
+      "percent": 100.0,
+      "wilson_95": [
+        0.7719046248681998,
+        1.0
+      ],
+      "disagreements": 0
+    },
+    "support": {
+      "passes": 12,
+      "total": 13,
+      "percent": 92.3076923076923,
+      "wilson_95": [
+        0.666860488286395,
+        0.986289578909774
+      ],
+      "disagreements": 0
+    },
+    "refusal": {
+      "passes": 6,
+      "total": 7,
+      "percent": 85.71428571428571,
+      "wilson_95": [
+        0.486872167860775,
+        0.9743203759421759
+      ],
+      "disagreements": 0
+    }
+  },
+  "refusals": {
+    "missing": {
+      "passes": 4,
+      "total": 4,
+      "percent": 100.0,
+      "wilson_95": [
+        0.5101091596030786,
+        1.0
+      ],
+      "disagreements": 0
+    },
+    "left_out": {
+      "passes": 2,
+      "total": 3,
+      "percent": 66.66666666666667,
+      "wilson_95": [
+        0.2076595988078242,
+        0.9385080559790691
+      ],
+      "disagreements": 0
+    }
+  },
+  "languages": {
+    "Filipino": {
+      "questions": 1,
+      "scores": {
+        "retrieved": {
+          "passes": 1,
+          "total": 1,
+          "percent": 100.0,
+          "wilson_95": [
+            0.2065493117918027,
+            1.0
+          ],
+          "disagreements": 0
+        },
+        "cited": {
+          "passes": 1,
+          "total": 1,
+          "percent": 100.0,
+          "wilson_95": [
+            0.2065493117918027,
+            1.0
+          ],
+          "disagreements": 0
+        },
+        "answer": {
+          "passes": 1,
+          "total": 1,
+          "percent": 100.0,
+          "wilson_95": [
+            0.2065493117918027,
+            1.0
+          ],
+          "disagreements": 0
+        },
+        "support": {
+          "passes": 1,
+          "total": 1,
+          "percent": 100.0,
+          "wilson_95": [
+            0.2065493117918027,
+            1.0
+          ],
+          "disagreements": 0
+        },
+        "refusal": {
+          "passes": 0,
+          "total": 0,
+          "percent": null,
+          "wilson_95": null,
+          "disagreements": 0
+        }
+      }
+    },
+    "Taglish": {
+      "questions": 3,
+      "scores": {
+        "retrieved": {
+          "passes": 2,
+          "total": 2,
+          "percent": 100.0,
+          "wilson_95": [
+            0.3423802239546494,
+            1.0
+          ],
+          "disagreements": 0
+        },
+        "cited": {
+          "passes": 2,
+          "total": 2,
+          "percent": 100.0,
+          "wilson_95": [
+            0.3423802239546494,
+            1.0
+          ],
+          "disagreements": 0
+        },
+        "answer": {
+          "passes": 2,
+          "total": 2,
+          "percent": 100.0,
+          "wilson_95": [
+            0.3423802239546494,
+            1.0
+          ],
+          "disagreements": 0
+        },
+        "support": {
+          "passes": 2,
+          "total": 2,
+          "percent": 100.0,
+          "wilson_95": [
+            0.3423802239546494,
+            1.0
+          ],
+          "disagreements": 0
+        },
+        "refusal": {
+          "passes": 1,
+          "total": 1,
+          "percent": 100.0,
+          "wilson_95": [
+            0.2065493117918027,
+            1.0
+          ],
+          "disagreements": 0
+        }
+      }
+    }
+  },
+  "service_repeats": 0,
+  "second_searches": 4,
+  "backup_answers": 1,
+  "failed_questions": {
+    "H07": {
+      "support": "A claim lacked support or a quote was irrelevant. Grader 1: The shown quote says only 'If such total portion from the employer is lesser, the employer shall pay the deficiency.' The comparison itself (employer contributions plus accrued interest against the retirement benefit due without the fund) is not in it. Grader 2: The quote requires payment of a shortfall but omits accrued interest and the comparison with benefits without the fund."
+    },
+    "H20": {
+      "refusal": "Answered a question it should have refused. Grader 1: Neither refuses nor says the combined rate is not stated. It lists the overtime and night-shift parts (30% on a 200% rate, plus 10%) without telling the reader that the total for the combination is not stated. No total is given, so wrong_if is not hit. Grader 2: The answer lists separate premiums without refusing or saying the combined rate is not stated."
+    }
+  }
+}
