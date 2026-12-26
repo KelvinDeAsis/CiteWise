@@ -70,6 +70,8 @@ Two AI models from different companies grade scores 3 and 4. Neither is the mode
 
 The date, the commit, the models, the settings, the question file's fingerprint, and every reply. Saved files hold only the short quotes the app shows, not the handbook's text.
 
+`approved_on` in `questions.json` is the day Kelvin told the test to run (2026-12-27). A second AI had checked the key against the handbook. The review copy had no marks from Kelvin, so a line-by-line human check is not claimed.
+
 ## Limits
 
 - 20 held-out questions give wide intervals. Read the counts, not only the rates.
