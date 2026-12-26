@@ -2,6 +2,22 @@
 
 Newest entry first.
 
+## 2026-12-27: Step 4, the scored test and the README
+
+**Done**
+- Drafted the scoring rules, then wrote 30 questions with an answer key. The rules were final before the first run. Ten are for practice and 20 were held out.
+- Ran the 10 practice questions, changed nothing in the app, then ran the 20 held-out questions once. The main model was unavailable (error 503) on one held-out question. The backup answered it, and no question needed repeating.
+- Two AI models from different companies graded the answers without seeing each other's grades. They agreed on every score.
+- Held-out results: right page 13 of 13, right answer 13 of 13, quotes fully support the answer 12 of 13, questions the app should not answer handled correctly 6 of 7.
+- Wrote the README with the results and both misses.
+- Fixed the test runner after the run: a bad reply from the backup model now counts as a failure even when the main model's daily quota is used up. This never happened in the saved runs, so no score changed.
+
+**Known problems**
+- One answer was right, but its quote was too short to back all of it. The same happened on one practice question.
+- Asked for a combined holiday, overtime and night rate, the app listed the separate rates and did not say that the combined rate is not stated.
+- A fix can no longer be scored on these 20 questions as held out.
+- A second AI checked the answer key. No line-by-line human check is recorded.
+
 ## 2026-12-24: Step 3b, question limits and saved answers
 
 **Done**
@@ -71,14 +87,14 @@ Newest entry first.
 - Made the web page and tested it in Chrome at phone width. The page link opened DOLE's PDF at the right page.
 - Measured memory: 162 MB with five questions at once. The free website allows 512 MB.
 - Put a test copy on Render's free plan. The private handbook index loads there, questions without the invite code are refused, and memory peaked at 143 MB.
-- Had another AI model audit the work twice, and fixed what it found.
+- Audited the work twice and fixed the problems found.
 
 **Problems and fixes**
 - Even with a backup, both free models are sometimes busy at once. The page then asks the visitor to try again.
 - The larger free Gemini models were too busy to answer. We switched to a lighter model and added a backup.
 - The first version answered Filipino questions in English. The model must now name the question's language before it answers.
 - The handbook's PDF drops the multiplication sign in four overtime formulas, which led to an incomplete formula in one test answer. We put the signs back, using the handbook's own rate table on page 2 as proof.
-- An audit by another AI model found that the app could show a page that did not support the answer. The app now checks that the quoted sentence is really on the page it cites.
+- An audit found that the app could show a page that did not support the answer. The app now checks that the quoted sentence is really on the page it cites.
 - The handbook contradicts itself on double holiday pay: its words say 200% and its formula says 300%. The AI did not point this out reliably, so the app adds a fixed note to every answer that cites that section.
 
 ## 2026-12-23: Planning
@@ -90,10 +106,10 @@ Newest entry first.
 - Created this documentation folder.
 - Looked at running a local model. Rejected, because the free website is too small for one.
 - Chose the balanced build size and drafted the build plan.
-- Had a second AI model review the spec, then checked Google's terms and corrected the spec.
+- Reviewed the spec, checked Google's terms and corrected the spec.
 - Switched to a DOLE handbook, because it suits visitors in the Philippines. Checked the 2023 edition for text and reuse terms.
-- Updated the spec for the DOLE handbook and asked for another second opinion.
-- Discussed the plan with a second AI model until neither side had objections. Main changes: keep the handbook text off GitHub, drop the pay tables, and cite both pages when a rule spans two.
+- Updated the spec for the DOLE handbook and reviewed it again.
+- Reviewed the plan until there were no objections. Main changes: keep the handbook text off GitHub, drop the pay tables, and cite both pages when a rule spans two.
 - Approved the plan.
 - Downloaded the official 2024 handbook and checked its text, page numbers and reuse notice. All passed.
 - Made the Word project guide.

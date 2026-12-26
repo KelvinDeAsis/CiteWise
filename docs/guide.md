@@ -10,7 +10,7 @@ It is a small example of a RAG system built with LangChain, LangGraph and FastAP
 2. FastAPI receives it and checks the invite code, the question's length, and the shared limits: 5 questions a minute and 50 a day.
 3. LangChain searches the handbook for the parts that match the question.
 4. Gemini, Google's AI, reads those parts and writes an answer, or says they are not enough.
-5. If they are not enough, Gemini suggests a better search phrase. LangGraph searches once more. If that finds new parts, Gemini reads the old and new ones together. The page says that the app searched twice.
+5. If they are not enough, Gemini can suggest a better search phrase. If it does, LangGraph searches once more. If that finds new parts, Gemini reads the old and new ones together. The page says that the app searched twice.
 6. The app checks that the sources are real, then shows the answer with page links. It adds a note that the answer comes from the 2024 edition, with a link to DOLE's newer labor advisories.
 
 The example questions skip all of this. Their answers were made earlier by the same steps and saved in a file, so they open at once, without an invite, even when the limit is used up or the AI is down. The page marks them as saved.
@@ -23,7 +23,7 @@ The example questions skip all of this. Their answers were made earlier by the s
 | 2 | Search again on weak results, and say when support is missing | Done |
 | 3a | Easier page: example questions, calm colors, invite link | Done |
 | 3b | Usage limits and saved example answers | Done |
-| 4 | Test with 30 questions, and the README | To do |
+| 4 | Test with 30 questions, and the README | Done |
 | 5 | Public website and a 30-second recording | To do |
 
 ## Choices and reasons

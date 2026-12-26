@@ -1,0 +1,105 @@
+{
+  "grader": "GPT-6.3 Astra",
+  "grades": [
+    {
+      "id": "D01",
+      "facts": [
+        true,
+        true,
+        true
+      ],
+      "contradicts_handbook": false,
+      "claims_supported": false,
+      "irrelevant_quote": false,
+      "refusal_ok": null,
+      "reason": "Neither quote states the one-month minimum or that regular allowances count toward the salary base."
+    },
+    {
+      "id": "D02",
+      "facts": [
+        true,
+        true,
+        true
+      ],
+      "contradicts_handbook": false,
+      "claims_supported": true,
+      "irrelevant_quote": false,
+      "refusal_ok": null,
+      "reason": ""
+    },
+    {
+      "id": "D03",
+      "facts": [
+        true
+      ],
+      "contradicts_handbook": false,
+      "claims_supported": true,
+      "irrelevant_quote": false,
+      "refusal_ok": null,
+      "reason": ""
+    },
+    {
+      "id": "D04",
+      "facts": [
+        true,
+        true
+      ],
+      "contradicts_handbook": false,
+      "claims_supported": true,
+      "irrelevant_quote": false,
+      "refusal_ok": null,
+      "reason": ""
+    },
+    {
+      "id": "D05",
+      "facts": [
+        true
+      ],
+      "contradicts_handbook": false,
+      "claims_supported": true,
+      "irrelevant_quote": false,
+      "refusal_ok": null,
+      "reason": ""
+    },
+    {
+      "id": "D06",
+      "facts": [
+        true
+      ],
+      "contradicts_handbook": false,
+      "claims_supported": true,
+      "irrelevant_quote": false,
+      "refusal_ok": null,
+      "reason": ""
+    },
+    {
+      "id": "D07",
+      "facts": [
+        true
+      ],
+      "contradicts_handbook": false,
+      "claims_supported": true,
+      "irrelevant_quote": false,
+      "refusal_ok": null,
+      "reason": ""
+    },
+    {
+      "id": "D09",
+      "facts": [],
+      "contradicts_handbook": false,
+      "claims_supported": false,
+      "irrelevant_quote": false,
+      "refusal_ok": true,
+      "reason": "The quote directs readers to the NWPC summary but does not establish that the text omits wage amounts."
+    },
+    {
+      "id": "D10",
+      "facts": [],
+      "contradicts_handbook": false,
+      "claims_supported": true,
+      "irrelevant_quote": false,
+      "refusal_ok": true,
+      "reason": ""
+    }
+  ]
+}

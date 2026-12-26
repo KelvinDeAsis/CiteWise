@@ -15,3 +15,6 @@ data/index*
 __pycache__/
 .pytest_cache/
 .ruff_cache/
+
+# Keeps two test runs from writing the same file
+eval/results/*.lock

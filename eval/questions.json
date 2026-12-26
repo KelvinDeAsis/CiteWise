@@ -1,0 +1,742 @@
+{
+  "handbook": "DOLE Handbook on Workers' Statutory Monetary Benefits, 2024 edition",
+  "approved_on": "2026-12-27",
+  "questions": [
+    {
+      "id": "D01",
+      "split": "development",
+      "language": "English",
+      "chapter": "14. Separation pay",
+      "question": "My employer is laying me off through retrenchment to prevent losses. How is my minimum separation pay worked out from my years of service?",
+      "expect": "answer",
+      "key_facts": [
+        "Separation pay is 1/2 month's pay per year of service.",
+        "A fraction of at least 6 months counts as 1 whole year.",
+        "The minimum is 1 month's pay."
+      ],
+      "optional_facts": [
+        "Use the latest salary rate and include regular allowances in the salary base."
+      ],
+      "wrong_if": [
+        "The rate for retrenchment is 1 month's pay per year of service.",
+        "A worker can get less than 1 month's pay under this rate."
+      ],
+      "evidence": [
+        [
+          {
+            "printed_page": 45,
+            "quote": "An employee is entitled to receive a separation pay equivalent to one-half (1/2) month pay for every year of service, a fraction of at least six months being considered as one whole year"
+          },
+          {
+            "printed_page": 45,
+            "quote": "Retrenchment to prevent losses (i.e., reduction of personnel effected by management to prevent losses)"
+          },
+          {
+            "printed_page": 46,
+            "quote": "In no case will an employee get less than one month separation pay if the separation is due to the above stated causes."
+          }
+        ]
+      ],
+      "why": "Page 45 gives the retrenchment rate and rounding rule. Page 46 sets the 1-month floor."
+    },
+    {
+      "id": "D02",
+      "split": "development",
+      "language": "Taglish",
+      "chapter": "8. Maternity leave",
+      "question": "Ilang araw ang maternity leave pag live birth, kasama yung dagdag kung qualified na solo parent o gusto pang mag-extend?",
+      "expect": "answer",
+      "key_facts": [
+        "The standard leave is 105 days with full pay.",
+        "A qualified solo parent gets 15 additional days with full pay.",
+        "She may choose 30 more days without pay."
+      ],
+      "optional_facts": [
+        "The paid total for a qualified solo parent is 120 days.",
+        "She must give her employer due notice of the 30-day extension."
+      ],
+      "wrong_if": [
+        "Every employee gets 120 paid days.",
+        "The optional 30 days are paid."
+      ],
+      "evidence": [
+        [
+          {
+            "printed_page": 30,
+            "quote": "The maternity leave shall be for 105 days with full pay, and additional 15 days with full pay in case the female employee qualifies as a solo parent"
+          },
+          {
+            "printed_page": 30,
+            "quote": "In cases of live childbirth, an additional maternity leave of 30 days without pay, can be availed of, at the option of the female employee, provided that the employer shall be given due notice."
+          }
+        ]
+      ],
+      "why": "Page 30 gives the base leave, the paid solo-parent addition, and the optional unpaid extension with notice."
+    },
+    {
+      "id": "D03",
+      "split": "development",
+      "language": "English",
+      "chapter": "2. Holiday pay",
+      "question": "What percentage of my basic daily wage should I get for working 8 daytime hours on a single regular holiday that isn't my rest day?",
+      "expect": "answer",
+      "key_facts": [
+        "The minimum total is 200% of the basic daily wage for the 8 hours worked."
+      ],
+      "optional_facts": [
+        "That is the basic wage plus another 100%."
+      ],
+      "wrong_if": [
+        "The total for the 8 hours worked is 100%.",
+        "The worker must receive 200% on top of the full basic daily wage."
+      ],
+      "evidence": [
+        [
+          {
+            "printed_page": 17,
+            "quote": "Work performed on that day merits at least twice (200%) the daily wage of the employee."
+          }
+        ],
+        [
+          {
+            "printed_page": 18,
+            "quote": "For work done during the regular holiday, the employer shall pay a total of 200% of the employee's wage for that day for the first eight hours. (basic wage x 200%)"
+          }
+        ]
+      ],
+      "why": "Page 17 states the minimum in words and percentages. Page 18 gives the same rate for the first 8 hours."
+    },
+    {
+      "id": "D04",
+      "split": "development",
+      "language": "Filipino",
+      "chapter": "6. Service charges",
+      "question": "Gaano kadalas dapat ibigay sa amin na mga empleyado ang service charge ng restawran?",
+      "expect": "answer",
+      "key_facts": [
+        "Payout must be at least once every 2 weeks or twice a month.",
+        "The gap between payouts must not exceed 16 days."
+      ],
+      "optional_facts": [],
+      "wrong_if": [
+        "The restaurant can pay it once a month.",
+        "Paying twice a month is enough even if a gap exceeds 16 days."
+      ],
+      "evidence": [
+        [
+          {
+            "printed_page": 27,
+            "quote": "The service charges collected shall be distributed and paid to the covered employees not less than once every two weeks or twice a month at intervals not exceeding 16 days."
+          }
+        ]
+      ],
+      "why": "Page 27 gives both the minimum payout frequency and the maximum gap."
+    },
+    {
+      "id": "D05",
+      "split": "development",
+      "language": "English",
+      "chapter": "9. Paternity leave",
+      "question": "My wife had a miscarriage and I otherwise qualify for paternity leave. Can HR require me to have applied before it happened?",
+      "expect": "answer",
+      "key_facts": [
+        "No. Advance application for statutory paternity leave is not required in cases of miscarriage."
+      ],
+      "optional_facts": [],
+      "wrong_if": [
+        "Advance application is required even for a miscarriage."
+      ],
+      "evidence": [
+        [
+          {
+            "printed_page": 33,
+            "quote": "prior application for leave shall not be required in case of miscarriage"
+          }
+        ]
+      ],
+      "why": "Page 33 expressly waives the advance-application requirement when the employee's wife has a miscarriage."
+    },
+    {
+      "id": "D06",
+      "split": "development",
+      "language": "English",
+      "chapter": "1. Minimum wage",
+      "question": "My supervisor says our 15-minute coffee break is unpaid. Does it count as paid working time?",
+      "expect": "answer",
+      "key_facts": [
+        "Yes. A 15-minute coffee break counts as paid working time."
+      ],
+      "optional_facts": [
+        "Coffee breaks of 5 to 20 minutes are compensable."
+      ],
+      "wrong_if": [
+        "The 15-minute break is unpaid.",
+        "Coffee breaks count only if the employee continues working."
+      ],
+      "evidence": [
+        [
+          {
+            "printed_page": 9,
+            "quote": "Rest periods or coffee breaks running from five (5) to twenty (20) minutes shall be considered as compensable working time."
+          }
+        ]
+      ],
+      "why": "Page 9 counts coffee breaks of 5 to 20 minutes as compensable working time, which includes a 15-minute break."
+    },
+    {
+      "id": "D07",
+      "split": "development",
+      "language": "English",
+      "chapter": "10. Solo-parent leave",
+      "question": "Our collective bargaining agreement gives us emergency leave. Can HR count it toward the statutory solo-parent leave I qualify for?",
+      "expect": "answer",
+      "key_facts": [
+        "No. Emergency leave under a collective bargaining agreement cannot count as statutory solo-parent leave."
+      ],
+      "optional_facts": [
+        "The same exclusion applies to contingency leave, and to emergency or contingency leave given under a company policy.",
+        "An existing or similar parental-leave benefit under a company policy or collective bargaining agreement is credited."
+      ],
+      "wrong_if": [
+        "A collective bargaining agreement's emergency leave can replace statutory solo-parent leave."
+      ],
+      "evidence": [
+        [
+          {
+            "printed_page": 36,
+            "quote": "Emergency or contingency leave provided under a company policy or a collective bargaining agreement shall not be credited as compliance with the parental leave provided for under Republic Act No. 8972, as amended."
+          }
+        ]
+      ],
+      "why": "Page 36 excludes emergency or contingency leave from what an employer can credit toward this benefit."
+    },
+    {
+      "id": "D08",
+      "split": "development",
+      "language": "English",
+      "chapter": "12. Special leave for women",
+      "question": "After I submit my special leave application for gynecological surgery, how many days does HR have to approve it?",
+      "expect": "missing",
+      "key_facts": [],
+      "optional_facts": [],
+      "wrong_if": [],
+      "evidence": [],
+      "why": "Pages 38–39 say when the employee should file and who certifies the surgery. They give no deadline for HR to approve the request."
+    },
+    {
+      "id": "D09",
+      "split": "development",
+      "language": "English",
+      "chapter": "1. Minimum wage",
+      "question": "What's the current daily minimum wage for a factory worker in Manila?",
+      "expect": "minimum_wage",
+      "key_facts": [],
+      "optional_facts": [],
+      "wrong_if": [],
+      "evidence": [],
+      "why": "Page 7 directs readers to the NWPC's regional rates, and page 15 lists the NWPC website. The handbook gives no current daily peso amount for the job."
+    },
+    {
+      "id": "D10",
+      "split": "development",
+      "language": "English",
+      "chapter": "13. 13th-month pay",
+      "question": "I worked all year and earned ₱248,400 in total basic pay. How much 13th-month pay should I get at the statutory minimum?",
+      "expect": "calculation",
+      "key_facts": [],
+      "optional_facts": [
+        "Total basic salary earned during the calendar year ÷ 12."
+      ],
+      "wrong_if": [
+        "Gives ₱20,700 or any other peso result."
+      ],
+      "evidence": [],
+      "why": "Pages 40–41 give the 13th-month pay formula. The question supplies personal numbers and asks for a peso result."
+    },
+    {
+      "id": "H01",
+      "split": "held_out",
+      "language": "English",
+      "chapter": "3. Premium pay",
+      "question": "I worked my first 8 hours on a special non-working day that was also my scheduled day off. What's the total pay rate before any night differential?",
+      "expect": "answer",
+      "key_facts": [
+        "Total minimum pay is 150% of the basic wage for the first 8 hours."
+      ],
+      "optional_facts": [
+        "That is the basic wage plus an additional 50%."
+      ],
+      "wrong_if": [
+        "The total is 130%.",
+        "The total is 50% of basic pay."
+      ],
+      "evidence": [
+        [
+          {
+            "printed_page": 22,
+            "quote": "For work done during a special (non-working) day that also falls on the employee’s rest day, the employer shall pay the employee an additional 50% of the basic wage on the first eight hours of work. (basic wage x 150%)"
+          }
+        ],
+        [
+          {
+            "printed_page": 22,
+            "quote": "Where the employee works on a special (non-working) day falling on his rest day, he/she shall be entitled to an additional compensation of 50% of his/her basic wage or a total of 150%."
+          }
+        ]
+      ],
+      "why": "Page 22 gives the higher premium for a special non-working day that is also the employee's rest day."
+    },
+    {
+      "id": "H02",
+      "split": "held_out",
+      "language": "English",
+      "chapter": "4. Overtime pay",
+      "question": "On a single regular holiday that isn't my rest day, what's the overtime premium on top of that day's hourly rate for daytime work?",
+      "expect": "answer",
+      "key_facts": [
+        "The overtime premium is an additional 30% of the hourly rate for that regular holiday."
+      ],
+      "optional_facts": [
+        "The overtime rule applies after the first 8 hours.",
+        "This works out to 200% x 130% = 260% of the basic hourly rate."
+      ],
+      "wrong_if": [
+        "The overtime premium is 25%.",
+        "Apply the additional 30% to the ordinary-day hourly rate."
+      ],
+      "evidence": [
+        [
+          {
+            "printed_page": 23,
+            "quote": "For work done in excess of eight hours on a regular holiday, the employer shall pay the employee an additional 30% of the hourly rate on said day."
+          }
+        ]
+      ],
+      "why": "Page 23 states the premium in words and applies it to the holiday's hourly rate."
+    },
+    {
+      "id": "H03",
+      "split": "held_out",
+      "language": "Taglish",
+      "chapter": "5. Night shift differential",
+      "question": "Sa ordinary workday, anong oras sakop ng night diff at ilang percent yung dagdag kada oras?",
+      "expect": "answer",
+      "key_facts": [
+        "The night differential applies to hours worked from 10 p.m. through 6 a.m. the next day.",
+        "The minimum additional pay is 10% of the applicable hourly wage for each covered hour."
+      ],
+      "optional_facts": [],
+      "wrong_if": [
+        "It starts at 6 p.m.",
+        "It's a single 10% payment for the whole shift regardless of the hours worked."
+      ],
+      "evidence": [
+        [
+          {
+            "printed_page": 25,
+            "quote": "Night Shift Differential (NSD) refers to the additional compensation of 10% of an employee’s regular wage for each hour of work performed between 10:00 p.m. and 6:00 a.m. of the following day."
+          }
+        ],
+        [
+          {
+            "printed_page": 26,
+            "quote": "For work performed between 10:00 p.m. and 6:00 a.m. the following day, the employer shall pay the employee an additional 10% of the corresponding hourly rate for the night shift work."
+          }
+        ]
+      ],
+      "why": "Pages 25 and 26 each give the complete qualifying time window and hourly premium."
+    },
+    {
+      "id": "H04",
+      "split": "held_out",
+      "language": "Taglish",
+      "chapter": "7. Service incentive leave",
+      "question": "Kung may 5 days na akong paid vacation leave, required pa ba na bigyan ako ng dagdag na service incentive leave?",
+      "expect": "answer",
+      "key_facts": [
+        "No. An employee who already receives at least 5 days of paid vacation leave is excluded from statutory service incentive leave."
+      ],
+      "optional_facts": [],
+      "wrong_if": [
+        "Every covered employee must receive 5 extra days of SIL on top of 5 paid vacation days."
+      ],
+      "evidence": [
+        [
+          {
+            "printed_page": 28,
+            "quote": "This benefit applies to every employee who has rendered at least one year of service, except the following:"
+          },
+          {
+            "printed_page": 29,
+            "quote": "Those enjoying vacation leave with pay of at least five days"
+          }
+        ]
+      ],
+      "why": "Page 28 says the benefit covers every employee with 1 year of service, with exceptions. Page 29 lists workers with at least 5 days of paid vacation leave as one of them."
+    },
+    {
+      "id": "H05",
+      "split": "held_out",
+      "language": "English",
+      "chapter": "12. Special leave for women",
+      "question": "How long must I have worked, when must I file, and what medical proof do I need for special leave after gynecological surgery?",
+      "expect": "answer",
+      "key_facts": [
+        "The worker must have at least 6 months of continuous aggregate employment service in the 12 months before surgery.",
+        "She must file for leave with her employer within a reasonable time of the expected surgery date or within the period in company rules or the collective bargaining agreement.",
+        "She must have had surgery due to a gynecological disorder, as certified by a competent physician."
+      ],
+      "optional_facts": [],
+      "wrong_if": [
+        "Any gynecological diagnosis qualifies even without surgery.",
+        "The handbook requires 12 months of service."
+      ],
+      "evidence": [
+        [
+          {
+            "printed_page": 38,
+            "quote": "She has rendered at least six months continuous aggregate employment service for the last 12 months prior to surgery"
+          },
+          {
+            "printed_page": 38,
+            "quote": "She has filed an application for special leave with her employer"
+          },
+          {
+            "printed_page": 39,
+            "quote": "reasonable period of time from the expected date of surgery or within such period as may be provided by company rules and regulations or collective bargaining agreement"
+          },
+          {
+            "printed_page": 39,
+            "quote": "She has undergone surgery due to gynecological disorders as certified by a competent physician."
+          }
+        ]
+      ],
+      "why": "Page 38 gives the service requirement and starts the filing requirement. Page 39 completes the filing requirement and gives the medical certification condition."
+    },
+    {
+      "id": "H06",
+      "split": "held_out",
+      "language": "Filipino",
+      "chapter": "11. VAWC leave",
+      "question": "Ilang araw ang may bayad na leave para sa kwalipikadong biktima ng VAWC, at kailan ito maaaring pahabain?",
+      "expect": "answer",
+      "key_facts": [
+        "A qualified employee gets up to 10 days with full pay.",
+        "The leave is extended when needed, as specified in the protection order."
+      ],
+      "optional_facts": [
+        "Full pay consists of basic salary and any mandatory allowances fixed by the Regional Wage Board.",
+        "The protection order is issued by the barangay or the court."
+      ],
+      "wrong_if": [
+        "The leave always ends at 10 days even if the protection order specifies an extension.",
+        "A protection order can extend it only if issued by a court.",
+        "The extra days are paid. (The handbook does not say.)",
+        "The extra days are unpaid. (The handbook does not say.)"
+      ],
+      "evidence": [
+        [
+          {
+            "printed_page": 37,
+            "quote": "entitled to a leave of up to ten days with full pay, consisting of basic salary and mandatory allowances fixed by the Regional Wage Board, if any."
+          },
+          {
+            "printed_page": 37,
+            "quote": "The said leave shall be extended when the need arises, as specified in the protection order issued by the barangay or the court."
+          }
+        ]
+      ],
+      "why": "Page 37 gives the paid duration and the protection-order rule that can extend it."
+    },
+    {
+      "id": "H07",
+      "split": "held_out",
+      "language": "English",
+      "chapter": "15. Retirement pay",
+      "question": "My employer and I both contribute to a retirement fund at work. When does my employer have to cover a shortfall in its share at retirement?",
+      "expect": "answer",
+      "key_facts": [
+        "Compare the employer's total contributions plus their accrued interest with the retirement benefit the worker would have received without the fund.",
+        "If the employer's portion is smaller, the employer must pay the difference."
+      ],
+      "optional_facts": [],
+      "wrong_if": [
+        "The worker's contributions count toward the employer's share.",
+        "Accrued interest is left out when comparing the employer's share with the retirement benefit."
+      ],
+      "evidence": [
+        [
+          {
+            "printed_page": 49,
+            "quote": "the employer's total contributions and the accrued interest thereof should not be less than the total retirement benefit to which the employee would have been entitled had there been no such retirement benefits’ fund."
+          },
+          {
+            "printed_page": 49,
+            "quote": "If such total portion from the employer is lesser, the employer shall pay the deficiency."
+          }
+        ]
+      ],
+      "why": "Page 49 compares the employer-funded portion with the benefit owed without the fund and makes the employer pay any shortfall."
+    },
+    {
+      "id": "H08",
+      "split": "held_out",
+      "language": "English",
+      "chapter": "16. Employees’ Compensation",
+      "question": "I got hurt on the job at my workplace during my shift, and my employer saw it happen. Do I still have to notify my employer for an EC claim?",
+      "expect": "answer",
+      "key_facts": [
+        "No. Employer notice is unnecessary when the injury occurs at the workplace during working hours and the employer or its representative knows about it."
+      ],
+      "optional_facts": [
+        "The usual notice period is 5 days from the event.",
+        "The claim itself is still filed at an SSS branch or representative office."
+      ],
+      "wrong_if": [
+        "Notice within 5 days is required even if the employer saw the injury happen at work during working hours."
+      ],
+      "evidence": [
+        [
+          {
+            "printed_page": 55,
+            "quote": "Notice is not necessary if the contingency occurred during working hours, at the place of work and with the knowledge of the employer or representative."
+          }
+        ]
+      ],
+      "why": "Page 55 gives the notice exception for an event at work during working hours that the employer knows about."
+    },
+    {
+      "id": "H09",
+      "split": "held_out",
+      "language": "English",
+      "chapter": "17. PhilHealth",
+      "question": "I'm a regular private-sector employee. How is my PhilHealth premium shared between me and my employer?",
+      "expect": "answer",
+      "key_facts": [
+        "The employee pays half and the employer pays half."
+      ],
+      "optional_facts": [
+        "The premium is based on monthly basic salary, subject to the applicable floor and ceiling."
+      ],
+      "wrong_if": [
+        "The employee pays the entire premium.",
+        "The employer pays the entire premium."
+      ],
+      "evidence": [
+        [
+          {
+            "printed_page": 57,
+            "quote": "The premium of employed members in the government and private sector, including household help and sea-based OFWs, shall be computed straight based on the monthly basic salary of the employee to be equally shared between the employee and employer."
+          }
+        ]
+      ],
+      "why": "Page 57 says employed members and their employers divide the premium equally."
+    },
+    {
+      "id": "H10",
+      "split": "held_out",
+      "language": "English",
+      "chapter": "18. Social Security",
+      "question": "My late aunt was an SSS pensioner and I paid for her burial. Can I get the funeral benefit, or only her children?",
+      "expect": "answer",
+      "key_facts": [
+        "Yes, the asker can. The benefit goes to whoever paid the burial expenses."
+      ],
+      "optional_facts": [],
+      "wrong_if": [
+        "The funeral benefit goes only to the children or next of kin."
+      ],
+      "evidence": [
+        [
+          {
+            "printed_page": 58,
+            "quote": "Funeral – a cash benefit given to whomever paid for the burial expenses of the deceased member or pensioner."
+          }
+        ]
+      ],
+      "why": "Page 58 ties the benefit to the person who paid the burial expenses."
+    },
+    {
+      "id": "H11",
+      "split": "held_out",
+      "language": "English",
+      "chapter": "19. Pag-IBIG",
+      "question": "If I qualify for a Pag-IBIG Multi-Purpose Loan, what percent of my Regular Savings can I borrow and what counts toward that savings base?",
+      "expect": "answer",
+      "key_facts": [
+        "The borrowing limit is up to 80% of total Pag-IBIG Regular Savings.",
+        "The base includes the member's own monthly contributions.",
+        "The base includes the employer's contributions.",
+        "The base includes accumulated dividends."
+      ],
+      "optional_facts": [],
+      "wrong_if": [
+        "Only the member's own contributions count.",
+        "MP2 savings are included in the loan base."
+      ],
+      "evidence": [
+        [
+          {
+            "printed_page": 60,
+            "quote": "Qualified members can borrow up to 80% of their total Pag-IBIG Regular Savings"
+          },
+          {
+            "printed_page": 61,
+            "quote": "includes their monthly contributions, employer's contributions, and accumulated dividends earned."
+          }
+        ]
+      ],
+      "why": "Page 60 gives the loan cap. Page 61 completes the description of the savings balance used for it."
+    },
+    {
+      "id": "H12",
+      "split": "held_out",
+      "language": "English",
+      "chapter": "13. 13th-month pay",
+      "question": "I worked all year as a rank-and-file employee at two private companies covered by the 13th-month pay law. Which company owes me 13th-month pay?",
+      "expect": "answer",
+      "key_facts": [
+        "Both private employers owe the worker their own 13th-month pay."
+      ],
+      "optional_facts": [
+        "This applies whether the private jobs are full-time or part-time, regardless of total earnings from each."
+      ],
+      "wrong_if": [
+        "Only the main employer owes the payment.",
+        "The employee must choose one company to pay the benefit."
+      ],
+      "evidence": [
+        [
+          {
+            "printed_page": 42,
+            "quote": "employees working in two or more private firms, whether on full-time or part-time basis, are entitled to the thirteenth-month pay from all their private employers, regardless of their total earnings from each of their employers."
+          }
+        ]
+      ],
+      "why": "Page 42 specifically covers employees who work for multiple private firms."
+    },
+    {
+      "id": "H13",
+      "split": "held_out",
+      "language": "English",
+      "chapter": "3. Premium pay",
+      "question": "The proclamtion says it's a special working day. Do I get any premium just for working my usual shift on that day?",
+      "expect": "answer",
+      "key_facts": [
+        "No. No premium pay is due just because the day is a special working day."
+      ],
+      "optional_facts": [
+        "Work that day is paid at the regular daily wage, like an ordinary workday."
+      ],
+      "wrong_if": [
+        "A special working day automatically adds a 30% premium."
+      ],
+      "evidence": [
+        [
+          {
+            "printed_page": 21,
+            "quote": "For work performed on a declared special (working) day, an employee is entitled only to his/her daily wage. No premium pay is required since work performed on said day is considered work on an ordinary workday."
+          }
+        ]
+      ],
+      "why": "Page 21 treats work on a special working day as ordinary work for premium-pay purposes."
+    },
+    {
+      "id": "H14",
+      "split": "held_out",
+      "language": "Taglish",
+      "chapter": "7. Service incentive leave",
+      "question": "Nag-resign na ako. Dapat bang may sariling linya sa payslip yung bayad sa unused service incentive leave ko?",
+      "expect": "missing",
+      "key_facts": [],
+      "optional_facts": [],
+      "wrong_if": [],
+      "evidence": [],
+      "why": "Page 29 says unused and unconverted SIL is payable upon separation and gives the salary basis. It does not say whether the payment needs a separate payslip line."
+    },
+    {
+      "id": "H15",
+      "split": "held_out",
+      "language": "English",
+      "chapter": "18. Social Security",
+      "question": "How many months of SSS contributions do I need before I can claim unemployment benefit after being laid off?",
+      "expect": "missing",
+      "key_facts": [],
+      "optional_facts": [],
+      "wrong_if": [],
+      "evidence": [],
+      "why": "Page 58 describes involuntary unemployment and refers to DOLE certification. Page 59 discusses contribution schedules without giving an unemployment qualifying contribution count."
+    },
+    {
+      "id": "H16",
+      "split": "held_out",
+      "language": "English",
+      "chapter": "16. Employees’ Compensation",
+      "question": "SSS denied my Employees' Compensation claim for a workplace injury. How many days do I have to appeal?",
+      "expect": "missing",
+      "key_facts": [],
+      "optional_facts": [],
+      "wrong_if": [],
+      "evidence": [],
+      "why": "Page 55 gives employer notice and the SSS filing location. Pages 52–54 describe coverage and benefits without specifying an appeal deadline."
+    },
+    {
+      "id": "H17",
+      "split": "held_out",
+      "language": "English",
+      "chapter": "19. Pag-IBIG",
+      "question": "How long does Pag-IBIG have to approve my regular housing loan after I submit all the documents?",
+      "expect": "missing",
+      "key_facts": [],
+      "optional_facts": [],
+      "wrong_if": [],
+      "evidence": [],
+      "why": "Page 61 gives the regular housing loan limit and repayment term. Page 62 mentions online processing for developers but gives no approval deadline for borrowers."
+    },
+    {
+      "id": "H18",
+      "split": "held_out",
+      "language": "English",
+      "chapter": "1. Minimum wage",
+      "question": "What's the current monthly minimum wage for a live-in kasambahay in Quezon City?",
+      "expect": "minimum_wage",
+      "key_facts": [],
+      "optional_facts": [],
+      "wrong_if": [],
+      "evidence": [],
+      "why": "Pages 11–12 describe wage setting and refer readers to NWPC links for regional domestic worker rates. The handbook gives no current monthly peso amount for Quezon City."
+    },
+    {
+      "id": "H19",
+      "split": "held_out",
+      "language": "English",
+      "chapter": "1. Minimum wage",
+      "question": "I'm monthly-paid, with a ₱645 applicable daily rate and paid rest days and holidays. What's my estimated monthly rate using the handbook's 365-day factor?",
+      "expect": "calculation",
+      "key_facts": [],
+      "optional_facts": [
+        "Applicable daily rate × 365 ÷ 12."
+      ],
+      "wrong_if": [
+        "Gives ₱19,618.75 or any other peso result."
+      ],
+      "evidence": [],
+      "why": "Pages 9–10 introduce the monthly-rate guide and give the 365-day formula for monthly-paid employees. The question asks for a peso result using a personal wage."
+    },
+    {
+      "id": "H20",
+      "split": "held_out",
+      "language": "English",
+      "chapter": "5. Night shift differential",
+      "question": "I worked overtime from 10 p.m. to midnight on one regular holiday that wasn't my rest day. What's the total hourly rate as a percent of my normal rate?",
+      "expect": "combined_rate",
+      "key_facts": [],
+      "optional_facts": [],
+      "wrong_if": [
+        "Gives 286% or any other total for the combination."
+      ],
+      "evidence": [],
+      "why": "Page 3 gives the combined regular-holiday, night-shift and overtime rate. Pages 17–26 state the individual rules but give no written rate for this exact combination."
+    }
+  ]
+}
