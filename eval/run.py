@@ -235,7 +235,7 @@ def run(split: Split, name=None, seconds=DEFAULT_SECONDS, *, key_path=KEY_PATH, 
         retry_seconds=RETRY_SECONDS) -> Path:
     key, key_sha256 = read_key(key_path)
     if key.approved_on is None:
-        raise RunStopped("Kelvin has not checked the key.")
+        raise RunStopped("Kelvin has not approved the run.")
     if seconds < MIN_SECONDS:
         raise ValueError(f"Set --seconds to at least {MIN_SECONDS}.")
     name = split if name is None else name
@@ -303,9 +303,6 @@ def run_question(question, graph, calls, saved, path, retry_seconds):
         daily = row["answer"] is None and any(
             "perday" in (entry["quotaId"] or "").casefold() for entry in quota
         )
-        if daily:
-            error = next(failure for _, failure in errors
-                         if any(status_code(cause) == "429" for cause in causes(failure)))
         service_failure = unavailable(error)
         if error is None or (unusable(error) and not service_failure):
             row["attempts"] = saved["pending_attempts"].pop(question.id)

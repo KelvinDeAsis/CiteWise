@@ -5,11 +5,12 @@ Newest entry first.
 ## 2026-12-27: Step 4, the scored test and the README
 
 **Done**
-- Wrote the scoring rule first, then 30 questions with an answer key. Ten are for practice and 20 were held out.
-- Ran the 10 practice questions, changed nothing in the app, then ran the 20 held-out questions once. Google's service had no failures, so no question was repeated.
+- Drafted the scoring rules, then wrote 30 questions with an answer key. The rules were final before the first run. Ten are for practice and 20 were held out.
+- Ran the 10 practice questions, changed nothing in the app, then ran the 20 held-out questions once. The main model was unavailable (error 503) on one held-out question. The backup answered it, and no question needed repeating.
 - Two AI models from different companies graded the answers without seeing each other's grades. They agreed on every score.
-- Held-out results: right page 13 of 13, right answer 13 of 13, quotes fully support the answer 12 of 13, correct refusals 6 of 7.
+- Held-out results: right page 13 of 13, right answer 13 of 13, quotes fully support the answer 12 of 13, questions the app should not answer handled correctly 6 of 7.
 - Wrote the README with the results and both misses.
+- Fixed the test runner after the run: a bad reply from the backup model now counts as a failure even when the main model's daily quota is used up. This never happened in the saved runs, so no score changed.
 
 **Known problems**
 - One answer was right, but its quote was too short to back all of it. The same happened on one practice question.

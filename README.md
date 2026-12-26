@@ -44,7 +44,9 @@ The app was scored once on 20 held-out questions on December 27, 2026. Nothing i
 | Right page cited | 13 of 13 | 77–100% |
 | Right answer | 13 of 13 | 77–100% |
 | Quotes fully support the answer | 12 of 13 | 67–99% |
-| Correctly declined to answer | 6 of 7 | 49–97% |
+| Handled correctly when it should not answer | 6 of 7 | 49–97% |
+
+The last row covers questions the handbook doesn't answer or the app leaves out on purpose. Of the six passes, four were refusals, one pointed to the official wage site, and one gave the formula without working out an amount.
 
 The two misses:
 

@@ -130,7 +130,7 @@ def test_runner_records_evidence_and_calls_but_never_chunk_text(local_run):
 def test_runner_refuses_unapproved_key(local_run, monkeypatch):
     local_run.write_key(question(), approved_on=None)
     monkeypatch.setattr(run, "load_settings", lambda: pytest.fail("Settings were loaded"))
-    with pytest.raises(run.RunStopped, match="Kelvin has not checked the key"):
+    with pytest.raises(run.RunStopped, match="Kelvin has not approved the run"):
         local_run.go()
 
 
@@ -261,17 +261,18 @@ def test_quota_details_from_callback_even_when_backup_answers(local_run):
                                       "quotaId": "RequestsPerMinute", "quotaValue": "20"}]
 
 
-def test_unusable_backup_reply_is_scored_after_a_primary_quota_error(local_run):
-    saved = local_run.go(primary=quota("PerMinute"), backup="invalid reply")
+@pytest.mark.parametrize("kind", ["PerMinute", "PerDay"])
+def test_unusable_backup_reply_is_scored_after_a_primary_quota_error(local_run, kind):
+    saved = local_run.go(primary=quota(kind), backup="invalid reply")
     row, = saved["questions"]
     assert row["failure"] == "ServiceFailure from ValidationError"
     assert row["attempts"] == []
-    assert saved["quota_errors"][0]["quotaId"] == "RequestsPerMinute"
+    assert saved["quota_errors"][0]["quotaId"] == f"Requests{kind}"
 
 
 def test_daily_quota_stops_without_waiting(local_run):
     with pytest.raises(run.RunStopped, match="daily quota used up, resume after midnight Pacific"):
-        local_run.go(primary=quota("PerDay"), backup="invalid reply")
+        local_run.go(primary=quota("PerDay"), backup=quota("PerDay"))
     saved = local_run.saved()
     assert saved["questions"] == [] and len(saved["pending_attempts"]["D01"]) == 1
     assert saved["quota_errors"][0]["quotaId"] == "RequestsPerDay"

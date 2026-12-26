@@ -123,7 +123,7 @@ def load_run(name, key_path, results):
         raise ValueError(f"{name} is not complete.")
     key, fingerprint = read_key(key_path)
     if key.approved_on is None:
-        raise ValueError("Kelvin has not checked the key.")
+        raise ValueError("Kelvin has not approved the run.")
     if fingerprint != saved["questions_sha256"]:
         raise ValueError("The question file has changed since this run.")
     questions = {q.id: q for q in key.questions if q.split == saved["split"]}

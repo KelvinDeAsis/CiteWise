@@ -1,6 +1,6 @@
 # How AskHandbook is scored
 
-This rule was written before the questions and before any scored run.
+The scoring rules were drafted before the questions and finalized before the first run.
 
 ## The questions
 
